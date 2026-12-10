@@ -14,7 +14,7 @@ export function describeError(error: unknown): string {
     return 'Connessione assente o server non raggiungibile.'
   }
   if (status === 429 || /rate limit|too many/i.test(message)) {
-    return 'Troppe richieste: riprova tra qualche minuto.'
+    return 'Raggiunto il limite di email di accesso gratuite: riprova più tardi. Intanto puoi giocare tranquillamente, la memoria delle carte resta su questo dispositivo.'
   }
   if (/expired|otp_expired/i.test(message)) return 'Il link è scaduto o è già stato usato: richiedine uno nuovo.'
   if (/invalid.*email|email.*invalid/i.test(message)) return 'Indirizzo email non valido.'

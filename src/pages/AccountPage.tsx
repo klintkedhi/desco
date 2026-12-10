@@ -97,6 +97,10 @@ function LoginForm() {
         Niente password: ricevi un link via email. Con l’accesso puoi creare un gruppo e condividere con gli amici la
         memoria delle carte già uscite.
       </p>
+      <p className="muted">
+        Se ricevi un errore di troppe richieste, è stato raggiunto il limite di email gratuite: riprova più tardi. Nel
+        frattempo puoi giocare tranquillamente anche senza accesso.
+      </p>
       <label className="account__field">
         <span className="field-label">Email</span>
         <input

@@ -52,6 +52,8 @@ export function TabooSetup({ onStart }: GameSetupProps<TabooConfig>) {
     <div className="stack">
       <p className="muted">Fai indovinare la parola alla tua squadra, senza dire quelle proibite.</p>
 
+      <MemoryPanel catalog={TABOO_CATALOG} memory={memory} noun="carte" singular="carta" />
+
       <TeamsEditor teams={config.teams} onChange={(teams) => update({ teams })} />
 
       <div className="card stack">
@@ -144,8 +146,6 @@ export function TabooSetup({ onStart }: GameSetupProps<TabooConfig>) {
       >
         Inizia la partita
       </button>
-
-      <MemoryPanel catalog={TABOO_CATALOG} memory={memory} noun="carte" singular="carta" />
 
       <details className="card taboo-rules">
         <summary>Come si gioca</summary>

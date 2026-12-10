@@ -50,6 +50,12 @@ export function MemoryPanel({ catalog, memory, noun, singular }: MemoryPanelProp
             )}{' '}
             Le {noun} uscite non tornano finché ce ne sono di nuove.
           </p>
+          {memory.source.kind === 'local' && account.configured && (
+            <p className="muted memory-panel__note">
+              Se l’accesso viene bloccato, è perché è stato raggiunto il limite di accessi gratuiti: puoi giocare
+              tranquillamente lo stesso.
+            </p>
+          )}
 
           {memory.error && <p className="memory-panel__error">{memory.error}</p>}
 
