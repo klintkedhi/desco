@@ -10,6 +10,9 @@ export function describeError(error: unknown): string {
       : undefined
 
   if (/codice invito non valido/i.test(message)) return 'Codice invito non valido.'
+  if (/anonymous sign-ins are disabled/i.test(message)) {
+    return 'L’ingresso con il codice non è ancora attivo: va abilitato su Supabase (accessi anonimi).'
+  }
   if (/failed to fetch|networkerror|load failed/i.test(message)) {
     return 'Connessione assente o server non raggiungibile.'
   }

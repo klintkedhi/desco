@@ -2,6 +2,7 @@ import { useState, type FormEvent } from 'react'
 import { Link } from 'react-router'
 import { useAccount } from '../shared/account/accountContext'
 import { formatInviteCode, type Group } from '../shared/account/groups'
+import { JoinGroupForm } from '../shared/account/JoinGroupForm'
 import { describeError } from '../shared/supabase/errors'
 import { ThemeToggle } from '../shared/theme/ThemeToggle'
 import { ConfirmButton } from '../shared/ui/ConfirmButton'
@@ -38,7 +39,24 @@ export function AccountPage() {
       ) : account.loading ? (
         <p className="muted">Caricamento…</p>
       ) : !account.user ? (
-        <LoginForm />
+        <>
+          <JoinGroupForm />
+          <LoginForm />
+        </>
+      ) : account.isAnonymous ? (
+        <>
+          <GroupsSection />
+          <section className="card stack">
+            <p>
+              Sei entrato con il codice, senza email: l’accesso vale solo su questo telefono e in questo browser. Se esci,
+              per rientrare ti basta di nuovo il codice.
+            </p>
+            <button type="button" className="btn btn--ghost" onClick={() => void account.signOut()}>
+              Esci
+            </button>
+          </section>
+          <LoginForm />
+        </>
       ) : (
         <>
           <GroupsSection />
@@ -92,10 +110,9 @@ function LoginForm() {
 
   return (
     <form className="card stack" onSubmit={submit}>
-      <h2 className="account__section-title">Accedi</h2>
+      <h2 className="account__section-title">Accedi con email</h2>
       <p className="muted">
-        Niente password: ricevi un link via email. Con l’accesso puoi creare un gruppo e condividere con gli amici la
-        memoria delle carte già uscite.
+        Serve solo a chi crea un gruppo o vuole usarlo su più dispositivi. Niente password: ricevi un link via email.
       </p>
       <p className="muted">
         Se ricevi un errore di troppe richieste, è stato raggiunto il limite di email gratuite: riprova più tardi. Nel
@@ -148,7 +165,7 @@ function GroupsSection() {
         )}
       </section>
 
-      <CreateGroupForm />
+      {!account.isAnonymous && <CreateGroupForm />}
       <JoinGroupForm />
     </>
   )
@@ -258,56 +275,6 @@ function CreateGroupForm() {
       {error && <p className="account__error">{error}</p>}
       <button type="submit" className="btn btn--primary" disabled={busy || name.trim() === ''}>
         {busy ? 'Creo…' : 'Crea gruppo'}
-      </button>
-    </form>
-  )
-}
-
-function JoinGroupForm() {
-  const account = useAccount()
-  const [code, setCode] = useState('')
-  const [busy, setBusy] = useState(false)
-  const [error, setError] = useState<string | null>(null)
-  const [joined, setJoined] = useState<string | null>(null)
-
-  return (
-    <form
-      className="card stack"
-      onSubmit={async (e) => {
-        e.preventDefault()
-        setBusy(true)
-        setError(null)
-        setJoined(null)
-        try {
-          const group = await account.joinGroup(code)
-          setJoined(group.name)
-          setCode('')
-        } catch (err) {
-          setError(describeError(err))
-        } finally {
-          setBusy(false)
-        }
-      }}
-    >
-      <h2 className="account__section-title">Entra in un gruppo</h2>
-      <label className="account__field">
-        <span className="field-label">Codice invito</span>
-        <input
-          className="input account__code-input"
-          value={code}
-          onChange={(e) => setCode(e.target.value)}
-          placeholder="ABCD-EFGH"
-          autoCapitalize="characters"
-          autoComplete="off"
-          spellCheck={false}
-          maxLength={12}
-          required
-        />
-      </label>
-      {error && <p className="account__error">{error}</p>}
-      {joined && <p aria-live="polite">Sei entrato in «{joined}».</p>}
-      <button type="submit" className="btn btn--primary" disabled={busy || code.trim() === ''}>
-        {busy ? 'Entro…' : 'Entra'}
       </button>
     </form>
   )

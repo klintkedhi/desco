@@ -56,7 +56,15 @@ export async function deleteGroup(client: SupabaseClient, groupId: string): Prom
 
 /** "abcd efgh" → "ABCDEFGH". */
 export function normalizeInviteCode(code: string): string {
-  return code.replace(/\s+/g, '').toUpperCase()
+  return code.replace(/[^0-9a-z]/gi, '').toUpperCase()
+}
+
+/** Lunghezza dei codici invito generati dal database. */
+export const INVITE_CODE_LENGTH = 8
+
+/** true se il codice ha la forma giusta (non dice se il gruppo esiste). */
+export function looksLikeInviteCode(code: string): boolean {
+  return normalizeInviteCode(code).length === INVITE_CODE_LENGTH
 }
 
 /** "ABCDEFGH" → "ABCD-EFGH", più leggibile da dettare. */

@@ -33,3 +33,12 @@
 .memory-panel > .btn {
   align-self: flex-start;
 }
+
+.memory-panel__note {
+  font-size: var(--text-sm);
+}
+
+.memory-panel .join-group {
+  padding-top: var(--space-2);
+  border-top: 1px solid var(--border, rgba(127, 127, 127, 0.25));
+}

@@ -97,6 +97,7 @@ export function AccountProvider({ children }: { children: ReactNode }) {
       configured: client !== null,
       loading: authLoading || (userId !== null && groupsLoadedFor !== userId),
       user,
+      isAnonymous: user?.is_anonymous ?? false,
       groups: visibleGroups,
       activeGroup: userId ? api.pickActiveGroup(visibleGroups, savedGroupId) : null,
       setActiveGroup,
@@ -122,8 +123,20 @@ export function AccountProvider({ children }: { children: ReactNode }) {
       },
 
       async joinGroup(code) {
-        const group = await api.joinGroup(requireClient(), code)
-        await refreshGroups()
+        const client = requireClient()
+        // Controllo prima del codice, per non creare utenti anonimi inutili.
+        if (!api.looksLikeInviteCode(code)) throw new Error('Codice invito non valido')
+        let uid = userId
+        if (!uid) {
+          // Niente email: un utente anonimo legato a questo browser.
+          const { data, error } = await client.auth.signInAnonymously()
+          if (error) throw error
+          uid = data.user?.id ?? null
+          if (!uid) throw new Error('Ingresso non riuscito')
+        }
+        const group = await api.joinGroup(client, code)
+        setGroups(await api.listGroups(client, uid))
+        setGroupsLoadedFor(uid)
         setActiveGroup(group.id)
         return group
       },

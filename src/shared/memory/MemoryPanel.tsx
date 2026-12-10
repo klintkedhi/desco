@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link } from 'react-router'
 import { useAccount } from '../account/accountContext'
+import { JoinGroupForm } from '../account/JoinGroupForm'
 import { describeError } from '../supabase/errors'
 import { ConfirmButton } from '../ui/ConfirmButton'
 import { countFresh, usedInCatalog, type CatalogItem } from './keys'
@@ -42,19 +43,21 @@ export function MemoryPanel({ catalog, memory, noun, singular }: MemoryPanelProp
               <>Memoria condivisa dal gruppo «{memory.source.groupName}».</>
             ) : account.configured ? (
               <>
-                Memoria salvata solo su questo dispositivo. <Link to="/account">Accedi</Link> per condividerla con il
-                tuo gruppo.
+                Memoria salvata solo su questo dispositivo.
               </>
             ) : (
               <>Memoria salvata solo su questo dispositivo.</>
             )}{' '}
             Le {noun} uscite non tornano finché ce ne sono di nuove.
           </p>
-          {memory.source.kind === 'local' && account.configured && (
-            <p className="muted memory-panel__note">
-              Se l’accesso viene bloccato, è perché è stato raggiunto il limite di accessi gratuiti: puoi giocare
-              tranquillamente lo stesso.
-            </p>
+          {memory.source.kind === 'local' && account.configured && !account.loading && (
+            <>
+              <JoinGroupForm embedded />
+              <p className="muted memory-panel__note">
+                Vuoi creare un gruppo tuo? <Link to="/account">Accedi con email</Link>. Se l’accesso con email viene
+                bloccato, è stato raggiunto il limite di email gratuite: puoi giocare tranquillamente lo stesso.
+              </p>
+            </>
           )}
 
           {memory.error && <p className="memory-panel__error">{memory.error}</p>}

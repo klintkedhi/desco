@@ -9,6 +9,10 @@ describe('describeError', () => {
     expect(describeError({ message: 'Email link is invalid or has expired' })).toMatch(/scaduto/)
   })
 
+  it('spiega se l’ingresso senza email non è attivo', () => {
+    expect(describeError({ message: 'Anonymous sign-ins are disabled', status: 422 })).toMatch(/non è ancora attivo/)
+  })
+
   it('mostra il messaggio originale per gli altri errori', () => {
     expect(describeError({ message: 'boh' })).toBe('Qualcosa è andato storto (boh).')
   })
