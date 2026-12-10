@@ -1,0 +1,108 @@
+# Luoghi, città e geografia
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Milano | Duomo | Lombardia | moda | Madonnina | nebbia
+Napoli | pizza | Vesuvio | Campania | Maradona | golfo
+Firenze | Toscana | Duomo | Uffizi | Arno | Ponte Vecchio
+Torino | Piemonte | Mole | Juventus | FIAT | Po
+Bologna | Emilia | dotta | grassa | tortellini | portici
+Palermo | Sicilia | capoluogo | arancine | mafia | Mondello
+Genova | Liguria | porto | pesto | Lanterna | mare
+Bari | Puglia | San Nicola | focaccia | orecchiette | Adriatico
+Verona | Arena | Romeo | Giulietta | balcone | Veneto
+Siena | Palio | Toscana | piazza | contrade | cavalli
+Pompei | scavi | Vesuvio | eruzione | antica | romana
+Colosseo | Roma | gladiatori | anfiteatro | antico | monumento
+Vaticano | Papa | San Pietro | Roma | Stato | cupola
+Fontana di Trevi | Roma | monetina | acqua | Anita Ekberg | lanciare
+Duomo | chiesa | cattedrale | Milano | piazza | cupola
+Dolomiti | montagne | Trentino | rocce | Alpi | sci
+Sardegna | isola | mare | Costa Smeralda | pecorino | nuraghe
+Sicilia | isola | Etna | Palermo | arancini | Trinacria
+Capri | isola | Faraglioni | Napoli | Grotta Azzurra | vip
+Lago di Garda | acqua | Desenzano | Sirmione | Veneto | Lombardia
+Costiera Amalfitana | Positano | mare | limoni | Campania | curve
+Cinque Terre | Liguria | paesi | sentiero | mare | colorate
+Alpi | montagne | catena | neve | nord | Monte Bianco
+Parigi | Francia | Tour Eiffel | capitale | Senna | Louvre
+Londra | Inghilterra | Big Ben | capitale | Tamigi | regina
+New York | America | Statua della Libertà | grattacieli | Manhattan | Grande Mela
+Tokyo | Giappone | capitale | sushi | Asia | grattacieli
+Barcellona | Spagna | Catalogna | Sagrada Familia | calcio | Gaudí
+Madrid | Spagna | capitale | Real | Prado | spagnolo
+Berlino | Germania | capitale | muro | tedesco | Brandeburgo
+Amsterdam | Olanda | canali | biciclette | tulipani | coffee shop
+Las Vegas | casinò | deserto | America | gioco d'azzardo | Nevada
+Hollywood | cinema | attori | Los Angeles | stelle | film
+Egitto | piramidi | faraoni | Nilo | Cairo | sfinge
+Piramidi | Egitto | faraoni | tombe | deserto | Giza
+Grecia | Atene | isole | mitologia | feta | Partenone
+Australia | canguri | Sydney | continente | koala | lontana
+Africa | continente | savana | safari | deserto | leoni
+America | Stati Uniti | Colombo | continente | dollaro | Washington
+Cina | Pechino | muraglia | Asia | cinese | popolosa
+India | Asia | Gandhi | curry | Taj Mahal | Bollywood
+Brasile | samba | Rio | calcio | carnevale | Amazzonia
+Messico | sombrero | tacos | tequila | America | Frida Kahlo
+Polo Nord | ghiaccio | orsi polari | freddo | Babbo Natale | artico
+Deserto | sabbia | caldo | cammello | dune | oasi
+Isola | mare | circondata | naufrago | terra | spiaggia
+Lago | acqua | dolce | barca | sponda | pesca
+Fiume | acqua | scorre | ponte | foce | sorgente
+Cascata | acqua | Niagara | cadere | alta | rumore
+Bosco | alberi | foresta | funghi | sentiero | legna
+Giungla | foresta | tropicale | Tarzan | liane | animali
+Grotta | caverna | buia | stalattiti | roccia | pipistrelli
+Collina | piccola | montagna | verde | vigna | dolce
+Porto | navi | barche | molo | mare | attraccare
+Faro | luce | mare | navi | torre | guardiano
+Ponte | fiume | attraversare | sopra | collegare | arco
+Piazza | centro | fontana | incontrarsi | città | aperta
+Chiesa | messa | prete | campanile | pregare | altare
+Castello | re | torri | fossato | medievale | principessa
+Stazione | treni | binari | biglietto | partenze | arrivi
+Aeroporto | aerei | voli | check-in | partenze | gate
+Metropolitana | sotterranea | binari | treno | fermata | città
+Autogrill | autostrada | sosta | panino | caffè | benzina
+Benzinaio | carburante | pieno | distributore | auto | pompa
+Farmacia | medicine | croce verde | sciroppo | ricetta | aspirina
+Edicola | giornali | riviste | figurine | quotidiano | chiosco
+Tabaccheria | sigarette | marche da bollo | gratta e vinci | francobolli | insegna
+Panetteria | michetta | forno | fornaio | pizza | brioche
+Pasticceria | dolci | cannoli | torte | pasticciere | vassoio
+Gelateria | cialda | cono | coppetta | gusti | estate
+Mercato | bancarelle | frutta | verdura | comprare | piazza
+Centro commerciale | negozi | shopping | parcheggio | grande | comprare
+Discoteca | ballare | musica | notte | DJ | buttafuori
+Teatro | spettacolo | palco | attori | sipario | platea
+Stadio | calcio | partita | tifosi | curva | spalti
+Zoo | animali | gabbie | visitare | leoni | scimmie
+Acquario | pesci | vasche | squali | delfini | pinguini
+Luna park | giostre | divertimento | fiera | zucchero filato | ottovolante
+Gardaland | parco divertimenti | giostre | Peschiera | Prezzemolo | Veneto
+Disneyland | Topolino | parco | giostre | Parigi | castello
+Campeggio | tenda | roulotte | natura | piazzola | vacanza
+Albergo | hotel | camera | notte | reception | stelle
+Ostello | economico | giovani | letti a castello | dormire | viaggio
+Rifugio | montagna | alpini | escursione | polenta | dormire
+Agriturismo | campagna | mangiare | fattoria | prodotti | vacanza
+Pizzeria | asporto | forno | pizzaiolo | mangiare | margherita
+Osteria | trattoria | vino | mangiare | rustica | taverna
+Bar | caffè | bancone | spritz | cornetto | aperitivo
+Pub | birra | inglese | irlandese | spina | freccette
+Ufficio | lavoro | scrivania | colleghi | capo | computer
+Fabbrica | operai | produzione | capannone | macchinari | lavoro
+Carcere | prigione | detenuti | celle | sbarre | guardie
+Tribunale | giudice | processo | avvocato | sentenza | legge
+Municipio | sindaco | comune | anagrafe | matrimonio | consiglio
+Università | studenti | esami | laurea | professori | facoltà
+Asilo | bambini | maestre | piccoli | giocare | grembiule
+Parco giochi | bambini | altalena | scivolo | sabbia | giostrine
+Cinema all'aperto | estate | film | schermo | stelle | sedie
+Ospizio | anziani | casa di riposo | vecchi | assistenza | nonni
+Sauna | caldo | sudare | vapore | legno | relax
+Terme | acqua calda | relax | benessere | piscine | fanghi
+Vigneto | uva | vino | filari | vendemmia | collina
+Fattoria | animali | campagna | contadino | mucche | galline
+Orto | verdure | coltivare | zappa | pomodori | giardino
+Cortile | casa | giocare | palazzo | aperto | interno

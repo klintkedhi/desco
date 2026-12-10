@@ -1,0 +1,116 @@
+# Cibo e bevande
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Carbonara | spaghetti | guanciale | uovo | pecorino | Roma
+Amatriciana | sugo | guanciale | pomodoro | pecorino | pasta
+Pesto | basilico | Genova | pinoli | aglio | frullare
+Risotto | parmigiano | brodo | mantecare | zafferano | Milano
+Gnocchi | patate | pasta | sugo | giovedì | forchetta
+Ravioli | ripieno | pasta | ricotta | sfoglia | quadrati
+Tortellini | Bologna | brodo | ripieno | pasta | ombelico
+Polenta | mais | farina | gialla | paiolo | nord
+Arancino | riso | fritto | Sicilia | ragù | palla
+Cannolo | Sicilia | ricotta | cialda | dolce | canditi
+Babà | Napoli | rum | dolce | spugnoso | pasticceria
+Sfogliatella | Napoli | ricotta | conchiglia | dolce | riccia
+Cassata | Sicilia | ricotta | canditi | torta | marzapane
+Pandoro | Natale | Verona | zucchero a velo | dolce | stella
+Colomba | Pasqua | dolce | mandorle | uccello | pace
+Focaccia | Genova | olio | forno | pane | rosmarino
+Piadina | Romagna | farcita | squacquerone | sottile | pane
+Bruschetta | pane | pomodoro | aglio | olio | tostato
+Mozzarella | bufala | latte | bianca | Campania | formaggio
+Parmigiano | formaggio | grattugiare | Reggio | stagionato | forma
+Gorgonzola | formaggio | erborinato | muffa | blu | piccante
+Prosciutto | crudo | Parma | maiale | affettato | San Daniele
+Mortadella | Bologna | affettato | pistacchio | rosa | maiale
+Salame | affettato | maiale | stagionato | fette | panino
+Bistecca | carne | griglia | Fiorentina | manzo | sangue
+Cotoletta | Milano | impanata | carne | fritta | vitello
+Polpette | carne | palline | sugo | nonna | macinato
+Hamburger | panino | carne | fast food | ketchup | americano
+Hot dog | würstel | panino | senape | americano | salsiccia
+Sushi | pesce | riso | crudo | Giappone | bacchette
+Kebab | carne | pita | turco | spiedo | salsa
+Patatine | fritte | ketchup | sacchetto | sale | croccanti
+Popcorn | mais | cinema | scoppiare | burro | sacchetto
+Insalata | lattuga | verdura | condire | olio | ciotola
+Minestrone | verdure | zuppa | brodo | cucchiaio | caldo
+Brodo | carne | caldo | malato | tortellini | dado
+Frittata | uova | padella | girare | cipolla | coperchio
+Omelette | uova | francese | padella | ripiena | piegata
+Toast | pane | prosciutto | formaggio | tostapane | caldo
+Tramezzino | pane | triangolo | bar | maionese | farcito
+Panino | pane | imbottito | merenda | prosciutto | morso
+Yogurt | latte | fermenti | vasetto | bianco | colazione
+Biscotti | latte | inzuppare | colazione | frollini | scatola
+Cereali | latte | colazione | ciotola | fiocchi | cornflakes
+Marmellata | frutta | barattolo | fetta | spalmare | albicocca
+Miele | api | dolce | barattolo | giallo | alveare
+Cioccolato | cacao | tavoletta | fondente | latte | dolce
+Caramella | dolce | zucchero | incartata | succhiare | bambini
+Chewing gum | masticare | bolla | menta | gomma | sputare
+Lecca lecca | caramella | bastoncino | succhiare | bambini | dolce
+Zucchero filato | fiera | rosa | nuvola | bastoncino | dolce
+Torta | compleanno | fetta | forno | dolce | candeline
+Crostata | marmellata | frolla | griglia | dolce | fetta
+Muffin | dolce | americano | stampo | mirtilli | tortina
+Ciambella | buco | dolce | fritta | glassa | anello
+Crêpe | francese | sottile | Nutella | padella | dolce
+Waffle | cialda | quadretti | belga | sciroppo | dolce
+Pancake | frittella | sciroppo | acero | colazione | americano
+Frittelle | impasto | Carnevale | zucchero | dolci | olio
+Chiacchiere | Carnevale | fritte | zucchero a velo | croccanti | bugie
+Macedonia | frutta | pezzi | ciotola | fresca | mista
+Anguria | cocomero | estate | rossa | semi | fetta
+Melone | estate | arancione | prosciutto | buccia | semi
+Fragola | rossa | frutto | panna | primavera | semini
+Ciliegia | rossa | nocciolo | coppia | albero | frutto
+Arancia | agrume | spremuta | Sicilia | vitamina C | sbucciare
+Limone | agrume | giallo | aspro | spremere | succo
+Pesca | frutto | estate | nocciolo | buccia | vellutata
+Uva | grappolo | vino | acini | vendemmia | vigna
+Ananas | tropicale | frutto | ciuffo | giallo | pizza
+Kiwi | verde | peloso | frutto | semi | Nuova Zelanda
+Cocco | noce | tropicale | palma | latte | bianco
+Avocado | verde | guacamole | nocciolo | messicano | toast
+Pomodoro | rosso | sugo | insalata | orto | passata
+Patata | tubero | fritte | purè | terra | gnocchi
+Carota | arancione | coniglio | verdura | vista | lunga
+Cipolla | piangere | strati | verdura | soffritto | rossa
+Aglio | spicchio | vampiri | alito | odore | soffritto
+Peperoncino | piccante | rosso | Calabria | corno | bruciare
+Melanzana | viola | parmigiana | verdura | ortaggio | grigliata
+Zucchina | verde | verdura | fiori | ortaggio | grigliata
+Zucca | arancione | Halloween | Cenerentola | intagliare | autunno
+Funghi | bosco | porcini | raccogliere | velenosi | autunno
+Castagne | autunno | caldarroste | riccio | bosco | marroni
+Noci | guscio | albero | Natale | gheriglio | frutta secca
+Pistacchio | verde | Bronte | frutta secca | gelato | guscio
+Olive | olio | verdi | nere | nocciolo | aperitivo
+Olio | oliva | extravergine | condire | bottiglia | friggere
+Aceto | balsamico | Modena | insalata | aspro | vino
+Sale | marino | salato | condire | bianco | grosso
+Pepe | nero | macinare | piccante | spezia | sale
+Maionese | uova | salsa | bianca | olio | tubetto
+Ketchup | pomodoro | salsa | rosso | patatine | bottiglia
+Peperoni | verdura | rossi | gialli | ortaggio | ripieni
+Gamberi | mare | crostacei | rosa | frittura | sgusciare
+Cozze | mare | guscio | nere | impepata | molluschi
+Tonno | pesce | scatoletta | mare | olio | rosso
+Salmone | pesce | rosa | affumicato | norvegese | fiume
+Spritz | aperitivo | Aperol | arancione | prosecco | Veneto
+Prosecco | bollicine | Veneto | brindisi | spumante | bianco
+Spumante | bollicine | brindisi | Capodanno | tappo | bottiglia
+Grappa | distillato | alcol | vinacce | digestivo | forte
+Limoncello | Amalfi | liquore | Sorrento | digestivo | giallo
+Tè | tazza | bustina | inglese | caldo | foglie
+Camomilla | rilassante | dormire | tisana | fiori | tazza
+Cioccolata calda | tazza | cacao | inverno | panna | densa
+Acqua frizzante | bollicine | gassata | bottiglia | naturale | bere
+Succo di frutta | bere | brick | cannuccia | pesca | bambini
+Coca Cola | bibita | nera | bollicine | lattina | americana
+Frullato | frutta | latte | banana | bicchiere | denso
+Ghiacciolo | estate | bastoncino | freddo | gelato | succhiare
+Granita | Sicilia | ghiaccio | brioche | limone | estate
+Brioche | colazione | dolce | Sicilia | granita | soffice

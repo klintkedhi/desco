@@ -1,0 +1,86 @@
+.account__title {
+  font-size: var(--text-2xl);
+}
+
+.account__section-title {
+  font-size: var(--text-lg);
+}
+
+.account__field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.account__error {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--danger);
+}
+
+.account__code-input {
+  font-family: ui-monospace, 'Cascadia Mono', Menlo, monospace;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.groups-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.group-item {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.group-item--active {
+  border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 7%, var(--surface));
+}
+
+.group-item__head,
+.group-item__code {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.group-item__head {
+  justify-content: space-between;
+}
+
+.group-item__name {
+  font-family: var(--font-display);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.group-item__badge {
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-size: var(--text-xs);
+  font-weight: 800;
+}
+
+.group-item__code code {
+  font-family: ui-monospace, 'Cascadia Mono', Menlo, monospace;
+  font-size: var(--text-lg);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.group-item > .btn {
+  align-self: flex-start;
+}

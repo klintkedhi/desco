@@ -1,0 +1,102 @@
+# Corpo, salute ed emozioni
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Naso | faccia | annusare | odore | respirare | Pinocchio
+Orecchio | sentire | ascoltare | testa | udito | Van Gogh
+Bocca | labbra | denti | parlare | mangiare | lingua
+Lingua | bocca | gusto | parlare | papille | assaggiare
+Occhio | vedere | vista | palpebra | ciglia | pupilla
+Sopracciglio | occhio | peli | fronte | pinzetta | alzare
+Capelli | testa | pettine | parrucchiere | biondi | taglio
+Barba | uomo | rasoio | peli | mento | baffi
+Baffi | labbro | peli | uomo | barba | gatto
+Collo | testa | spalle | giraffa | sciarpa | gola
+Spalla | braccio | collo | appoggiare | zaino | lussazione
+Gomito | braccio | piegare | articolazione | tennis | urtare
+Ginocchio | gamba | piegare | rotula | menisco | articolazione
+Piede | camminare | dita | scarpa | caviglia | tallone
+Mano | dita | palmo | stringere | salutare | polso
+Dito | mano | unghia | indice | pollice | anello
+Unghia | dito | tagliare | smalto | lima | mangiarsi
+Pancia | stomaco | ombelico | grassa | mangiare | addominali
+Ombelico | pancia | buco | bottone | centro | cordone
+Cuore | battito | amore | sangue | petto | organo
+Cervello | testa | pensare | intelligenza | mente | neuroni
+Polmoni | respirare | aria | fumo | petto | organo
+Scheletro | ossa | Halloween | teschio | corpo | anatomia
+Muscoli | palestra | forza | bicipiti | allenamento | braccio
+Sangue | rosso | vene | ferita | donare | vampiro
+Pelle | corpo | crema | abbronzatura | tatuaggio | rughe
+Ruga | pelle | vecchiaia | viso | crema | anziani
+Brufolo | pelle | adolescenti | viso | schiacciare | acne
+Lentiggini | pelle | puntini | viso | rosse | sole
+Fossette | sorriso | guance | buchetti | viso | carine
+Raffreddore | naso | starnuti | fazzoletto | influenza | muco
+Febbre | temperatura | termometro | malato | caldo | gradi
+Tosse | gola | sciroppo | raffreddore | secca | influenza
+Influenza | febbre | malattia | inverno | virus | letto
+Mal di denti | antidolorifico | dolore | carie | gonfio | bocca
+Singhiozzo | spavento | acqua | hic | trattenere | respiro
+Russare | dormire | rumore | naso | notte | letto
+Solletico | ridere | piedi | ascelle | toccare | sensibile
+Prurito | grattare | pelle | zanzara | irritazione | fastidio
+Livido | botta | viola | pelle | colpo | blu
+Cerotto | ferita | taglio | attaccare | pelle | disinfettare
+Ingessatura | rotto | osso | frattura | braccio | firme
+Stampelle | camminare | gamba | rotta | appoggiarsi | zoppicare
+Sedia a rotelle | disabile | ruote | spingere | camminare | handicap
+Ambulanza | sirena | ospedale | emergenza | 118 | barella
+Pronto soccorso | ospedale | emergenza | codice | attesa | triage
+Vaccino | siringa | puntura | malattia | virus | prevenire
+Siringa | ago | puntura | iniezione | infermiere | medicina
+Pillola | medicina | inghiottire | compressa | acqua | farmaco
+Occhiali da sole | estate | lenti scure | luce | vista | spiaggia
+Apparecchio per i denti | dritti | ortodontista | ferretti | bocca | ragazzi
+Dieta | dimagrire | mangiare | chili | peso | bilancia
+Sonnellino | dormire | pomeriggio | pisolino | divano | breve
+Insonnia | dormire | notte | sveglio | pecore | letto
+Incubo | sogno | brutto | paura | notte | svegliarsi
+Felicità | gioia | contento | sorriso | allegro | stare bene
+Tristezza | piangere | lacrime | malinconia | giù | depressione
+Rabbia | furia | urlare | ira | nervoso | rosso
+Paura | spavento | terrore | brivido | horror | fifa
+Gelosia | Otello | invidia | fidanzata | possessivo | tradimento
+Vergogna | arrossire | imbarazzo | rosso | nascondersi | timidezza
+Noia | monotonia | sbadigliare | niente da fare | lento | pomeriggio
+Nostalgia | ricordi | passato | mancare | tristezza | casa
+Sorpresa | inaspettato | regalo | festa | stupore | oh
+Amore | cuore | passione | coppia | San Valentino | bacio
+Amicizia | migliore | legame | fedele | compagni | fiducia
+Coraggio | paura | eroe | affrontare | audace | leone
+Pazienza | aspettare | calma | santo | tempo | sopportare
+Pigrizia | poltrire | divano | lavorare | lento | voglia
+Fame | mangiare | stomaco | brontolare | lupo | cibo
+Sete | bere | acqua | gola | caldo | secca
+Stanchezza | sbadiglio | dormire | fatica | riposo | sfinito
+Lacrime | piangere | occhi | tristezza | gocce | commozione
+Sorriso | labbra | felice | denti | ridere | smile
+Abbraccio | orso | stringere | affetto | coccole | amico
+Carezza | mano | dolce | morbida | affetto | gatto
+Applauso | mani | battere | spettacolo | bravo | pubblico
+Fischio | labbra | soffiare | suono | arbitro | richiamare
+Occhiolino | ammiccare | strizzare | complice | segnale | chiudere
+Linguaccia | smorfia | fuori | bambini | dispetto | boccaccia
+Pugno | mano | chiusa | colpire | boxe | dita
+Schiaffo | mano | guancia | colpire | ceffone | rosso
+Inchino | piegarsi | saluto | teatro | rispetto | Giappone
+Stretta di mano | salutare | mani | accordo | presentarsi | affari
+Sudore | caldo | gocce | palestra | puzza | sudare
+Mal di pancia | stomaco | dolore | mangiato troppo | bagno | cibo
+Allergia | starnuti | polline | primavera | reazione | antistaminico
+Vertigini | girare la testa | altezza | equilibrio | capogiro | cadere
+Mal di mare | nave | nausea | onde | vomitare | barca
+Jet lag | fuso orario | volo | stanchezza | aereo | ore
+Abbronzatura | sole | pelle | spiaggia | crema | scura
+Scottatura | sole | rossa | pelle | bruciatura | crema
+Massaggio | rilassare | schiena | mani | olio | muscoli
+Doccia fredda | gelata | acqua | brivido | svegliarsi | sorpresa
+Respiro | aria | polmoni | inspirare | fiato | naso
+Battito | cuore | polso | ritmo | pulsazioni | veloce
+Memoria | ricordare | dimenticare | cervello | mente | elefante
+Sbornia | alcol | ubriaco | bere | mal di testa | vino
+Ciglia | occhio | palpebra | mascara | lunghe | desiderio

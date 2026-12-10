@@ -1,0 +1,142 @@
+# Carte di base (dal prototipo)
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Spiaggia | mare | sabbia | ombrellone | estate | costume
+Pizza | mozzarella | pomodoro | forno | Napoli | margherita
+Calcio | pallone | gol | squadra | stadio | partita
+Caffè | tazzina | bar | espresso | moka | zucchero
+Scuola | maestra | banco | compiti | studenti | lezione
+Natale | Babbo | regali | albero | dicembre | presepe
+Telefono | chiamare | cellulare | squillo | numero | smartphone
+Gatto | miao | felino | topo | baffi | animale
+Cane | abbaiare | guinzaglio | osso | cuccia | animale
+Ospedale | medico | infermiere | malato | letto | pronto soccorso
+Aereo | volare | pilota | aeroporto | ali | viaggio
+Treno | binario | stazione | biglietto | vagone | ferrovia
+Pioggia | ombrello | acqua | nuvole | gocce | bagnato
+Sole | caldo | luce | estate | stella | cielo
+Luna | notte | satellite | piena | cielo | astronauta
+Montagna | neve | vetta | scalare | alta | sci
+Libro | leggere | pagine | autore | biblioteca | romanzo
+Cinema | film | schermo | popcorn | biglietto | attore
+Matrimonio | sposi | anello | chiesa | abito | nozze
+Compleanno | torta | candeline | auguri | festa | anni
+Gelato | cono | coppetta | freddo | gusti | estate
+Dentista | poltrona | carie | trapano | bocca | studio
+Chitarra | corde | suonare | strumento | accordi | musica
+Pasta | spaghetti | sugo | acqua | cuocere | al dente
+Bicicletta | pedali | ruote | sella | pedalare | catena
+Vulcano | lava | eruzione | Etna | Vesuvio | cratere
+Fantasma | spirito | lenzuolo | paura | castello | morto
+Pirata | nave | tesoro | benda | uncino | mare
+Orologio | ore | tempo | lancette | polso | sveglia
+Specchio | riflesso | immagine | vetro | guardarsi | bagno
+Frigorifero | freddo | cucina | cibo | freezer | elettrodomestico
+Vampiro | sangue | Dracula | denti | notte | aglio
+Rossetto | labbra | trucco | specchio | donna | bacio
+Tartaruga | guscio | lenta | rettile | mare | Ninja
+Formaggio | latte | parmigiano | mozzarella | grattugiato | topo
+Venezia | gondola | canali | laguna | carnevale | San Marco
+Roma | capitale | Colosseo | Papa | Lazio | Tevere
+Ascensore | piano | salire | scendere | bottone | palazzo
+Neve | bianca | fredda | inverno | fiocchi | pupazzo
+Poliziotto | arresto | ladro | divisa | legge | sirena
+Pompiere | fuoco | incendio | idrante | camion | spegnere
+Cuoco | cucina | ristorante | chef | piatti | ricetta
+Zanzara | puntura | prurito | insetto | estate | ronzio
+Ape | miele | pungere | alveare | insetto | fiore
+Farfalla | ali | bruco | colori | volare | insetto
+Elefante | proboscide | grande | Africa | zanne | orecchie
+Giraffa | collo | lungo | macchie | Africa | alta
+Leone | re | savana | criniera | ruggire | felino
+Squalo | denti | mare | pinna | pericoloso | pesce
+Ombrello | pioggia | aprire | bagnarsi | manico | riparare
+Occhiali | vista | lenti | naso | vedere | sole
+Chiave | porta | serratura | aprire | mazzo | casa
+Letto | dormire | cuscino | lenzuola | camera | materasso
+Doccia | acqua | lavarsi | bagno | sapone | shampoo
+Spazzolino | denti | dentifricio | lavare | bocca | setole
+Computer | tastiera | mouse | schermo | internet | portatile
+Internet | rete | web | sito | connessione | online
+Televisione | schermo | canale | telecomando | programma | guardare
+Radio | ascoltare | musica | stazione | canzone | frequenza
+Supermercato | spesa | carrello | cassa | prodotti | comprare
+Banca | soldi | conto | mutuo | prestito | sportello
+Ristorante | mangiare | cameriere | menù | conto | tavolo
+Vacanza | ferie | viaggio | estate | mare | riposo
+Valigia | viaggio | vestiti | bagaglio | aeroporto | ruote
+Bussola | nord | ago | direzione | orientarsi | sud
+Fiore | petali | profumo | giardino | rosa | stelo
+Albero | foglie | rami | tronco | radici | bosco
+Mela | frutto | rossa | Biancaneve | verde | torsolo
+Banana | gialla | frutto | scimmia | buccia | tropicale
+Uovo | gallina | tuorlo | albume | guscio | frittata
+Pane | forno | farina | fornaio | panino | mollica
+Vino | uva | rosso | bianco | bicchiere | cantina
+Birra | schiuma | boccale | luppolo | pub | bionda
+Calendario | giorni | mesi | anno | data | settimana
+Scacchi | re | regina | torre | pedone | mossa
+Carte da gioco | mazzo | fante | poker | scopa | asso
+Dado | lanciare | facce | numeri | gioco | sei
+Palloncino | aria | gonfiare | festa | scoppiare | elio
+Arcobaleno | colori | pioggia | cielo | sole | sette
+Temporale | tuoni | fulmini | pioggia | nuvole | vento
+Fuoco | fiamme | caldo | bruciare | legna | accendino
+Sedia | sedersi | gambe | tavolo | schienale | mobile
+Finestra | vetro | aprire | vista | tende | casa
+Giardino | piante | fiori | erba | prato | siepe
+Piscina | nuotare | acqua | tuffo | cloro | costume
+Palestra | allenamento | pesi | sport | muscoli | fitness
+Maratona | correre | chilometri | gara | traguardo | corsa
+Olimpiadi | medaglia | oro | sport | anelli | giochi
+Strega | scopa | magia | cappello | Halloween | pozione
+Drago | fuoco | ali | fiaba | cavaliere | sputare
+Principessa | castello | rospo | corona | re | fiaba
+Robot | macchina | metallo | automa | intelligenza | androide
+Astronauta | spazio | razzo | Luna | tuta | NASA
+Dinosauro | estinto | preistoria | fossile | T-Rex | Jurassic
+Selfie | foto | telefono | scattare | Instagram | faccia
+Nonna | anziana | nipoti | famiglia | mamma | vecchia
+Sognare | dormire | notte | incubo | letto | occhi chiusi
+Ridere | risata | divertente | barzelletta | sorriso | scherzo
+Ballare | danza | musica | discoteca | passi | ballerino
+Cantare | voce | canzone | musica | coro | karaoke
+Bacio | labbra | amore | romantico | coppia | guancia
+Sanremo | festival | canzone | Liguria | Ariston | febbraio
+Carnevale | maschere | coriandoli | Venezia | costumi | febbraio
+Befana | Epifania | scopa | calze | carbone | gennaio
+Ferragosto | falò | vacanza | estate | quindici | festa
+Lasagna | pasta | besciamella | ragù | forno | strati
+Tiramisù | mascarpone | caffè | savoiardi | dolce | cacao
+Nutella | cioccolato | nocciole | spalmabile | barattolo | pane
+Panettone | Natale | dolce | Milano | canditi | uvetta
+Semaforo | rosso | verde | giallo | strada | incrocio
+Autostrada | casello | pedaggio | corsia | Autogrill | velocità
+Parcheggio | auto | posto | macchina | strisce blu | multa
+Mondiali | calcio | Coppa | nazionali | squadre | FIFA
+Tennis | racchetta | pallina | rete | Sinner | campo
+Ciclismo | bici | Giro | tappa | maglia rosa | corridore
+Formula Uno | Ferrari | gara | pilota | pista | Gran Premio
+Museo | quadri | arte | mostra | opere | visita
+Gondola | Venezia | romantica | remo | canale | barca
+Torre di Pisa | pendente | Toscana | storta | campanile | Piazza dei Miracoli
+Postino | lettere | bicicletta | consegnare | pacchi | buca
+Parrucchiere | capelli | taglio | forbici | piega | phon
+Barbiere | Siviglia | rasoio | capelli | baffi | taglio
+Mal di testa | dolore | aspirina | emicrania | tempie | stress
+Sbadiglio | sonno | bocca | stanco | noia | aprire
+Starnuto | naso | raffreddore | etciù | salute | allergia
+Pigiama | dormire | notte | letto | vestito | camicia da notte
+Sveglia | mattina | suonare | comodino | orologio | presto
+Cappuccino | latte | caffè | schiuma | colazione | bar
+Cornetto | brioche | colazione | bar | crema | cappuccino
+Aperitivo | spritz | stuzzichini | bar | sera | drink
+Karaoke | cantare | microfono | canzoni | testo | stonato
+Tatuaggio | pelle | inchiostro | ago | disegno | tatuatore
+Biblioteca | libri | prestito | silenzio | leggere | scaffali
+Cimitero | morti | tombe | lapidi | fiori | sepolto
+Fantacalcio | asta | giocatori | squadra | voti | lega
+Ikea | mobili | svedese | montare | polpette | negozio
+Netflix | serie | film | streaming | abbonamento | guardare
+WhatsApp | messaggi | chat | spunte | gruppo | telefono
+Password | segreta | accesso | codice | account | dimenticare

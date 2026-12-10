@@ -1,0 +1,79 @@
+# Trasporti, scuola e vita quotidiana
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Autobus | fermata | biglietto | autista | pubblico | linea
+Tram | binari | città | elettrico | fermata | Milano
+Taxi | tassista | giallo | corsa | tassametro | chiamare
+Moto | due ruote | casco | Ducati | centauro | Harley
+Monopattino | ruote | spingere | bambini | elettrico | manubrio
+Camion | grande | trasporto | tir | merci | rimorchio
+Trattore | campagna | contadino | campi | ruote grandi | arare
+Nave | mare | crociera | porto | capitano | grande
+Traghetto | nave | auto | isola | trasporto | Sardegna
+Sottomarino | sommergibile | acqua | profondità | periscopio | giallo
+Elicottero | decollare | volare | pale | atterrare | soccorso
+Mongolfiera | pallone | aria calda | cesto | volare | cielo
+Funivia | montagna | cabina | cavi | salire | sci
+Seggiovia | sci | montagna | sedile | salire | impianto
+Crociera | nave | vacanza | mare | cabina | tappe
+Patente | guidare | esame | scuola guida | punti | documento
+Multa | vigile | pagare | divieto | sanzione | eccesso di velocità
+Autovelox | velocità | multa | foto | strada | limite
+Ingorgo | traffico | coda | auto | fermi | clacson
+Clacson | auto | suonare | rumore | volante | strombazzare
+Casco | testa | moto | proteggere | sicurezza | bici
+Cintura di sicurezza | auto | allacciare | clic | sedile | incidente
+Ruota di scorta | gomma | bucata | auto | cambiare | bagagliaio
+Benzina | carburante | pieno | distributore | litri | diesel
+Rotonda | incrocio | girare | strada | precedenza | circolare
+Strisce pedonali | attraversare | attraversamento | strada | zebra | bianche
+Marciapiede | camminare | strada | pedoni | bordo | lato
+Galleria | tunnel | buio | montagna | strada | arte
+Pedaggio | autostrada | casello | pagare | Telepass | biglietto
+Biglietto del treno | viaggio | binario | obliterare | Italo | controllore
+Ritardo | scuse | treno | aspettare | orario | puntuale
+Passaporto | documento | viaggio | estero | foto | dogana
+Carta d'identità | documento | comune | foto | anagrafe | scadenza
+Codice fiscale | lettere | numeri | tessera | documento | Agenzia delle Entrate
+Tasse | pagare | Stato | fisco | dichiarazione | evasione
+Bolletta | luce | gas | pagare | scadenza | consumi
+Affitto | casa | pagare | mese | proprietario | inquilino
+Mutuo | casa | banca | prestito | rate | anni
+Condominio | palazzo | appartamenti | vicini | amministratore | riunione
+Trasloco | scatoloni | casa | cambiare | camion | spostare
+Spesa | supermercato | carrello | lista | comprare | sacchetti
+Scontrino | cassa | pagare | prezzo | fiscale | ricevuta
+Saldi | sconti | negozi | gennaio | comprare | prezzi
+Fila | coda | aspettare | ufficio | posta | turno
+Numerino | turno | fila | prendere | aspettare | salumeria
+Lista della spesa | carta | comprare | supermercato | elenco | dimenticare
+Pausa caffè | ufficio | macchinetta | colleghi | break | lavoro
+Ferie | vacanza | lavoro | agosto | riposo | giorni liberi
+Lunedì | settimana | primo giorno | lavoro | odioso | domenica
+Weekend | sabato | domenica | fine settimana | riposo | venerdì
+Straordinari | lavoro | ore in più | ufficio | pagati | tardi
+Stipendio | soldi | lavoro | mese | busta paga | guadagnare
+Colloquio di lavoro | curriculum | assunzione | domande | candidato | azienda
+Curriculum | lavoro | esperienze | colloquio | foto | europeo
+Pensione | anziano | lavoro | smettere | INPS | anni
+Compiti | scuola | casa | esercizi | maestra | quaderno
+Interrogazione | scuola | professore | voto | domande | lavagna
+Pagella | voti | scuola | fine anno | genitori | quadrimestre
+Lavagna | gesso | scuola | scrivere | nera | cancellino
+Zaino scolastico | libri | spalle | pesante | quaderni | astuccio
+Astuccio | penne | matite | scuola | cerniera | gomma
+Ricreazione | intervallo | scuola | merenda | pausa | campanella
+Campanella | scuola | suonare | fine | lezione | ricreazione
+Bocciato | ripetere | anno | scuola | promosso | voti
+Copiare | compito | verifica | vicino di banco | bigliettino | scuola
+Vacanze estive | scuola | estate | mare | tre mesi | finite
+Esame di guida | patente | istruttore | macchina | promosso | quiz
+Lezione di piano | solfeggio | maestro | tasti | spartito | suonare
+Pigiama party | amiche | dormire | notte | festa | sacco a pelo
+Festa a sorpresa | segreto | nascondersi | compleanno | buio | auguri
+Regalo | pacchetto | fiocco | compleanno | Natale | scartare
+Cartolina | vacanza | francobollo | saluti | foto | spedire
+Diario | segreto | scrivere | ricordi | lucchetto | caro
+Fotografia | immagine | scattare | ricordo | album | ritratto
+Album di famiglia | foto | ricordi | parenti | sfogliare | vecchie
+Mal di schiena | dolore | postura | lombare | sedia | ernia

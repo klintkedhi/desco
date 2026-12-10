@@ -1,0 +1,97 @@
+# Azioni e verbi
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Correre | veloce | gambe | corsa | maratona | fretta
+Camminare | piedi | passi | passeggiare | lento | strada
+Saltare | canguro | alto | molla | rana | gambe
+Nuotare | acqua | piscina | mare | bracciate | pesce
+Volare | aereo | ali | cielo | uccello | alto
+Arrampicarsi | salire | parete | albero | mani | scimmia
+Cadere | terra | inciampare | giù | scivolare | farsi male
+Scivolare | ghiaccio | cadere | bagnato | buccia di banana | pavimento
+Inciampare | cadere | piede | ostacolo | gradino | scivolare
+Spingere | forza | mani | avanti | tirare | porta
+Tirare | corda | forza | spingere | maniglia | trascinare
+Lanciare | palla | buttare | braccio | tirare | prendere
+Afferrare | prendere | mano | stringere | presa | acchiappare
+Abbracciare | stretta | stringere | affetto | coccole | amico
+Baciare | labbra | schiocco | amore | guancia | coppia
+Piangere | lacrime | triste | occhi | singhiozzare | bambino
+Urlare | gridare | voce | forte | strillare | arrabbiato
+Sussurrare | voce | piano | orecchio | segreto | bisbigliare
+Fischiare | labbra | suono | fischietto | arbitro | canzone
+Mangiare | cibo | bocca | masticare | pranzo | fame
+Bere | acqua | bicchiere | sete | sorso | liquido
+Cucinare | chef | fornelli | ricetta | pentola | cuoco
+Dormire | letto | sonno | notte | sognare | riposare
+Svegliarsi | mattina | sbadiglio | aprire gli occhi | alzarsi | letto
+Lavarsi | acqua | sapone | doccia | pulito | bagno
+Vestirsi | abiti | mettere | indossare | mattina | armadio
+Truccarsi | fondotinta | viso | rossetto | specchio | mascara
+Pettinarsi | capelli | piega | spazzola | specchio | nodi
+Stirare | ferro | vestiti | pieghe | asse | camicia
+Cucire | ago | filo | stoffa | sarta | bottone
+Pulire | sporco | straccio | detersivo | casa | polvere
+Spazzare | scopa | pavimento | polvere | paletta | pulire
+Leggere | libro | parole | pagine | occhi | lettura
+Scrivere | penna | foglio | parole | lettera | tastiera
+Disegnare | matita | foglio | arte | schizzo | colori
+Dipingere | pennello | quadro | tela | colori | pittore
+Fotografare | flash | macchina | scatto | immagine | obiettivo
+Telefonare | chiamare | cornetta | numero | squillo | pronto
+Litigare | discutere | urlare | arrabbiarsi | lite | pace
+Fare pace | litigare | scusa | abbraccio | perdonare | amici
+Mentire | bugia | falso | naso | Pinocchio | verità
+Promettere | promessa | giurare | parola | mantenere | impegno
+Dimenticare | ricordare | memoria | scordare | testa | perdere
+Ricordare | memoria | passato | dimenticare | nostalgia | mente
+Aspettare | attesa | tempo | fila | pazienza | ritardo
+Viaggiare | turista | valigia | partire | turismo | aereo
+Guidare | auto | volante | patente | strada | macchina
+Parcheggiare | auto | posto | manovra | strisce | retromarcia
+Pagare | soldi | conto | carta | cassa | prezzo
+Comprare | negozio | soldi | acquistare | spesa | shopping
+Vendere | soldi | negozio | prezzo | comprare | cliente
+Rubare | ladro | furto | prendere | polizia | nascondere
+Nascondere | non vedere | segreto | cercare | nascondino | coprire
+Cercare | trovare | perso | guardare | frugare | Google
+Trovare | cercare | scoprire | perso | oggetti smarriti | tesoro
+Vincere | primo | gara | perdere | campione | premio
+Perdere | sconfitta | vincere | smarrire | partita | ultimo
+Barare | imbrogliare | regole | gioco | carte | trucco
+Contare | numeri | uno | due | tre | matematica
+Indovinare | risposta | pensare | intuire | quiz | sapere
+Mimare | gesti | senza parlare | imitare | teatro | mimo
+Imitare | copiare | voce | rifare | pappagallo | uguale
+Applaudire | mani | battere | bravo | spettacolo | pubblico
+Brindare | bicchieri | salute | cin cin | festa | alzare
+Festeggiare | evviva | celebrare | compleanno | gioia | brindare
+Traslocare | casa | scatoloni | camion | nuova | spostare
+Sposarsi | matrimonio | sì | anello | chiesa | marito
+Divorziare | separarsi | matrimonio | avvocato | ex | finire
+Nascere | nascita | parto | bambino | mamma | vita
+Invecchiare | capelli bianchi | anziano | rughe | anni | età
+Crescere | alto | diventare grande | bambino | età | sviluppo
+Dimagrire | dieta | peso | chili | bilancia | palestra
+Ingrassare | chili | peso | mangiare | pancia | dieta
+Abbaiare | cane | bau | verso | rumore | guaire
+Starnutire | naso | etciù | raffreddore | salute | allergia
+Sbadigliare | sonno | bocca | stanchezza | noia | aprire
+Bussare | porta | toc toc | nocche | entrare | colpi
+Suonare | strumento | musica | campanello | chitarra | pianoforte
+Ballare il liscio | balera | coppia | valzer | Romagna | anziani
+Fare la spesa | supermercato | carrello | comprare | lista | cibo
+Prendere il sole | spiaggia | abbronzarsi | sdraio | crema | caldo
+Fare il bagno | acqua | mare | vasca | lavarsi | nuotare
+Pescare | esca | canna | amo | lago | rete
+Cacciare | doppietta | fucile | animali | preda | cinghiale
+Pregare | preghiera | Dio | chiesa | mani giunte | Ave Maria
+Votare | elezioni | scheda | urna | seggio | candidato
+Protestare | manifestazione | sciopero | cartelli | piazza | contro
+Scioperare | lavoro | protesta | sindacato | fermarsi | treni
+Chiacchierare | parlare | pettegolezzi | amiche | conversare | bar
+Spettegolare | pettegolezzi | parlare | alle spalle | gossip | vicine
+Scherzare | ridere | battuta | burla | divertente | serio
+Sorridere | smile | labbra | felice | denti | contento
+Arrossire | pomodoro | vergogna | guance | imbarazzo | timido
+Rimandare | dopo | domani | procrastinare | spostare | rinviare

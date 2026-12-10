@@ -1,0 +1,35 @@
+.game-over {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  text-align: center;
+}
+
+.game-over__emoji {
+  font-size: 4.5rem;
+  line-height: 1;
+  animation: game-over-pop 0.5s cubic-bezier(0.2, 1.6, 0.4, 1);
+}
+
+.game-over__title {
+  font-size: var(--text-2xl);
+  color: var(--accent);
+}
+
+.game-over .scoreboard {
+  text-align: left;
+}
+
+.game-over__actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+@keyframes game-over-pop {
+  from {
+    transform: scale(0.3);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,103 @@
+# Sport e giochi
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Pallavolo | rete | schiacciata | muro | volley | sei
+Pallacanestro | basket | Michael Jordan | NBA | tiro da tre | rimbalzo
+Rugby | palla ovale | meta | mischia | placcaggio | All Blacks
+Nuoto | piscina | acqua | stile libero | vasche | Federica Pellegrini
+Sci | neve | montagna | piste | discesa | scarponi
+Snowboard | neve | tavola | montagna | piste | salti
+Pattinaggio | ghiaccio | Carolina Kostner | piroette | lame | scivolare
+Golf | buca | mazza | pallina | green | caddie
+Boxe | pugni | ring | guantoni | KO | pugile
+Judo | kimono | cintura | arte marziale | giapponese | lotta
+Karate | cintura nera | arte marziale | mosse | giapponese | kimono
+Scherma | spada | fioretto | maschera | stoccata | pedana
+Equitazione | cavallo | sella | cavalcare | fantino | ostacoli
+Vela | barca | vento | regata | mare | Luna Rossa
+Surf | onde | tavola | mare | cavalcare | California
+Arrampicata | parete | corda | roccia | salire | appigli
+Corsa | correre | gara | velocità | scarpe | atletica
+Salto in alto | asticella | atletica | Fosbury | materasso | Tamberi
+Lancio del peso | atletica | sfera | pedana | pesante | braccio
+Ginnastica | palestra | esercizi | trave | corpo libero | atleta
+Yoga | posizioni | rilassamento | tappetino | respiro | India
+Pilates | esercizi | tappetino | addominali | postura | corpo
+Calcetto | cinque | porticine | campo | amici | giovedì
+Ping pong | tennis tavolo | racchetta | pallina | rete | cinese
+Padel | racchetta | vetro | pareti | campo | quattro
+Bocce | pallino | lanciare | anziani | campo | accosto
+Biliardo | stecca | buche | tavolo | palle | verde
+Freccette | bersaglio | lanciare | pub | centro | punte
+Bowling | birilli | strike | palla | pista | scarpe
+Biliardino | calcio balilla | omini | manopole | bar | tavolo
+Motocross | fuoristrada | fango | salti | sterrato | casco
+MotoGP | Mugello | Valentino Rossi | gara | pista | Ducati
+Giro d'Italia | ciclismo | maglia rosa | tappe | biciclette | corsa
+Tour de France | ciclismo | maglia gialla | Champs-Élysées | tappe | biciclette
+Champions League | coppa | calcio | Europa | squadre | inno
+Serie A | campionato | calcio | squadre | italiano | classifica
+Juventus | Torino | bianconeri | calcio | squadra | zebra
+Inter | Milano | nerazzurri | calcio | squadra | biscione
+Milan | rossoneri | San Siro | calcio | squadra | diavolo
+Rigore | calcio | dischetto | portiere | fallo | tirare
+Fuorigioco | calcio | regola | VAR | attaccante | bandierina
+Gol | calcio | rete | segnare | porta | esultare
+Cartellino rosso | arbitro | espulsione | calcio | fallo | giallo
+Tifoso | squadra | stadio | curva | sciarpa | cori
+Medaglia d'oro | primo | vincere | podio | Olimpiadi | premio
+Podio | primo | secondo | terzo | medaglie | gradini
+Racchetta | tennis | colpire | corde | palla | manico
+Pallone | calcio | rotondo | gonfiare | calciare | sfera
+Fischietto | arbitro | soffiare | fischiare | partita | suono
+Allenamento | esercizi | preparazione | palestra | sudare | fatica
+Panchina | riserve | allenatore | sedersi | parco | giocatori
+Squadra | gruppo | compagni | giocatori | maglia | insieme
+Campione | vincere | primo | migliore | titolo | trofeo
+Tiro alla fune | corda | tirare | squadre | forza | gara
+Nascondino | contare | nascondersi | cercare | gioco | tana
+Acchiapparella | correre | prendere | bambini | toccare | gioco
+Campana | gessetto | saltare | numeri | bambini | sasso
+Mosca cieca | bendato | occhi | prendere | bambini | gioco
+Monopoli | soldi | case | tabellone | dadi | Parco della Vittoria
+Risiko | carri armati | territori | dadi | conquistare | mondo
+Scarabeo | parole | lettere | tabellone | punti | tessere
+Cluedo | assassino | stanza | arma | indagine | colpevole
+Tombola | Natale | numeri | cartelle | ambo | cinquina
+Briscola | carte | napoletane | gioco | punti | coppia
+Settebello | scopa | carte | denari | napoletane | primiera
+Poker | carte | bluff | fiches | scala reale | puntare
+Solitario | carte | Freecell | computer | Windows | gioco
+Sudoku | numeri | griglia | nove | rompicapo | caselle
+Cruciverba | parole | orizzontali | verticali | definizioni | caselle
+Puzzle | pezzi | incastrare | immagine | tessere | montare
+Cubo di Rubik | colori | facce | girare | rompicapo | quadrati
+Lego | mattoncini | costruire | colorati | incastro | danese
+Bambola | gioco | bambina | Barbie | vestiti | giocattolo
+Barbie | bambola | Ken | rosa | bionda | giocattolo
+Peluche | orsacchiotto | morbido | giocattolo | abbracciare | stoffa
+Trottola | girare | giocattolo | punta | equilibrio | ruotare
+Aquilone | vento | filo | volare | cielo | spiaggia
+Altalena | parco | dondolare | spingere | bambini | catene
+Scivolo | parco | scendere | bambini | acquapark | scaletta
+Videogioco | console | giocare | joystick | schermo | PlayStation
+PlayStation | console | Sony | videogiochi | joystick | giocare
+Super Mario | Nintendo | idraulico | baffi | funghi | Luigi
+Tetris | blocchi | incastrare | righe | videogioco | russo
+Pac-Man | fantasmi | pallini | giallo | labirinto | mangiare
+Fortnite | videogioco | battle royale | balletti | online | costruire
+Minecraft | blocchi | videogioco | costruire | cubi | creeper
+Carte Pokémon | collezionare | Pikachu | mazzo | scambiare | figure
+Figurine | album | Panini | collezionare | doppioni | celo manca
+Gioco dell'oca | caselle | dadi | tabellone | oca | arrivare
+Domino | tessere | puntini | allineare | cadere | effetto
+Dama | pedine | scacchiera | mangiare | bianche | nere
+Morra cinese | sasso | carta | forbice | mani | sfida
+Battaglia navale | navi | griglia | colpito | affondato | coordinate
+Indovinello | domanda | risposta | pensare | enigma | rompicapo
+Caccia al tesoro | indizi | cercare | mappa | premio | squadre
+Gratta e vinci | biglietto | milionario | fortuna | tabaccheria | moneta
+Lotteria | biglietto | estrazione | premio | fortuna | Capodanno
+Superenalotto | numeri | jackpot | schedina | milioni | estrazione
+Scommessa | puntare | vincere | soldi | quota | partita
+Fair play | lealtà | sportività | rispetto | avversario | regole

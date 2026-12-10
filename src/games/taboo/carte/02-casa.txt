@@ -1,0 +1,129 @@
+# Casa e oggetti
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Divano | sedersi | soggiorno | cuscini | sdraiarsi | televisione
+Poltrona | sedersi | braccioli | comoda | divano | salotto
+Armadio | vestiti | ante | camera | grucce | appendere
+Cassetto | aprire | mobile | tirare | calzini | comodino
+Comodino | letto | lampada | cassetto | notte | camera
+Lampada | luce | accendere | paralume | abat-jour | scrivania
+Lampadina | luce | Edison | avvitare | bruciata | watt
+Tavolo | mangiare | sedie | gambe | tovaglia | legno
+Tappeto | pavimento | persiano | volante | stendere | salotto
+Cuscino | letto | testa | dormire | federa | morbido
+Coperta | letto | freddo | lana | coprirsi | inverno
+Lenzuola | letto | cambiare | stendere | cotone | materasso
+Materasso | letto | dormire | molle | memory | rete
+Culla | neonato | dondolare | dormire | bambino | ninna nanna
+Scrivania | studiare | lavoro | computer | sedia | ufficio
+Libreria | scaffali | leggere | mobile | parete | negozio
+Mensola | parete | appoggiare | scaffale | libri | legno
+Porta | aprire | chiudere | maniglia | entrare | chiave
+Campanello | suonare | porta | din don | ospite | citofono
+Citofono | campanello | portone | chi è | condominio | rispondere
+Serratura | chiave | porta | girare | scassinare | chiudere
+Tenda | finestra | doccia | tirare | stoffa | campeggio
+Persiana | finestra | tapparella | chiudere | buio | luce
+Balcone | terrazzo | fuori | ringhiera | piante | affacciarsi
+Terrazzo | balcone | tetto | piante | sole | aperto
+Cantina | sotterranea | vino | buio | scale | umida
+Soffitta | tetto | polvere | vecchie cose | sottotetto | scale
+Garage | macchina | parcheggiare | box | basculante | attrezzi
+Camino | fuoco | legna | Babbo Natale | inverno | fumo
+Termosifone | caldo | inverno | riscaldamento | radiatore | acqua
+Condizionatore | freddo | estate | aria | telecomando | caldo
+Ventilatore | aria | pale | estate | girare | fresco
+Forno | cuocere | pizza | caldo | torta | cucina
+Microonde | scaldare | cucina | piatto | girare | bip
+Lavatrice | bucato | panni | centrifuga | oblò | cesto
+Lavastoviglie | piatti | bicchieri | cucina | pastiglia | sporchi
+Aspirapolvere | Folletto | pulire | tappeto | rumore | sacchetto
+Scopa | pulire | pavimento | paletta | spazzare | strega
+Secchio | acqua | pulire | manico | spiaggia | straccio
+Spugna | lavare | piatti | assorbire | gialla | SpongeBob
+Detersivo | pulire | lavare | piatti | bucato | sapone
+Ferro da stiro | camicia | vestiti | vapore | caldo | asse
+Mollette | bucato | stendere | appendere | panni | filo
+Pentola | cucinare | acqua | coperchio | bollire | pasta
+Padella | friggere | cucinare | manico | antiaderente | frittata
+Coltello | tagliare | lama | cucina | affilato | forchetta
+Forchetta | posate | rebbi | mangiare | coltello | cucchiaio
+Cucchiaio | posate | brodo | minestra | zuppa | mescolare
+Bicchiere | bere | vetro | acqua | brindisi | calice
+Tazza | caffè | manico | tè | colazione | latte
+Piatto | mangiare | tavola | fondo | piano | lavare
+Tovagliolo | bocca | pulirsi | tavola | carta | stoffa
+Bottiglia | acqua | vetro | tappo | vino | plastica
+Cavatappi | vino | bottiglia | cameriere | sughero | aprire
+Apriscatole | lattina | lama | scatoletta | tonno | cucina
+Grattugia | formaggio | pangrattato | parmigiano | buchi | cucina
+Mattarello | pasta | stendere | nonna | legno | pizza
+Tostapane | elettrodomestico | toast | fette | saltare | colazione
+Moka | caffè | Bialetti | fornello | gorgogliare | italiana
+Frullatore | frutta | lame | milkshake | cucina | rumore
+Bilancia | peso | grammi | chili | dieta | pesare
+Termometro | febbre | temperatura | gradi | ascella | misurare
+Phon | capelli | asciugare | aria calda | bagno | rumore
+Asciugamano | mare | bagno | spugna | doccia | telo
+Sapone | lavare | mani | bolle | schiuma | profumato
+Dentifricio | fresco | tubetto | spazzolino | menta | lavare
+Rasoio | barba | radersi | lametta | schiuma | elettrico
+Pettine | capelli | denti | pidocchi | spazzola | nodi
+Profumo | odore | spruzzare | boccetta | fragranza | Chanel
+Trucco | viso | rossetto | ombretto | donna | specchio
+Smalto | unghie | colore | pennello | mani | asciugare
+Gioielli | oro | collana | anello | prezioso | orecchini
+Collana | regalo | gioiello | perle | catenina | ciondolo
+Anello | dito | matrimonio | fidanzamento | oro | gioiello
+Orecchini | coppia | gioielli | buco | pendenti | lobi
+Borsa | donna | spalla | portafoglio | pelle | manico
+Portafoglio | soldi | tasca | carte | documenti | pelle
+Zaino | spalle | scuola | libri | montagna | cerniera
+Ombrellone | spiaggia | sole | sabbia | mare | lettino
+Cappello | testa | coprire | sole | visiera | elegante
+Sciarpa | collo | inverno | freddo | lana | avvolgere
+Guanti | mani | freddo | dita | inverno | lana
+Scarpe | piedi | lacci | camminare | paio | tacco
+Ciabatte | piedi | casa | infradito | comode | pantofole
+Stivali | piedi | pioggia | gomma | alti | scarpe
+Calzini | piedi | paio | spaiati | lavatrice | scarpe
+Cravatta | collo | nodo | camicia | elegante | giacca
+Giacca | vestito | maniche | elegante | cravatta | bottoni
+Cappotto | inverno | freddo | lungo | lana | bottoni
+Jeans | pantaloni | denim | blu | tasche | strappati
+Maglione | lana | inverno | collo | caldo | maniche
+Costume da bagno | mare | piscina | nuotare | bikini | spiaggia
+Bottone | asola | camicia | cucire | chiudere | giacca
+Cerniera | zip | chiudere | giacca | aprire | denti
+Ago | cucire | filo | cruna | pungere | sarta
+Forbici | tagliare | lame | carta | sarta | punte
+Colla | attaccare | stick | tubetto | appiccicoso | vinilica
+Scotch | nastro | adesivo | attaccare | trasparente | pacco
+Penna | scrivere | inchiostro | biro | tappo | blu
+Matita | scrivere | gomma | temperino | grafite | disegnare
+Gomma | cancellare | matita | errore | morbida | masticare
+Righello | misurare | linea | centimetri | dritto | scuola
+Calcolatrice | numeri | conti | tasti | matematica | somma
+Quaderno | scuola | pagine | righe | quadretti | scrivere
+Agenda | appuntamenti | date | giorni | scrivere | impegni
+Busta | lettera | francobollo | posta | chiudere | indirizzo
+Francobollo | lettera | posta | busta | collezione | spedire
+Candela | cera | stoppino | luce | accendere | compleanno
+Accendino | fuoco | fiamma | sigaretta | gas | scintilla
+Fiammifero | fuoco | accendere | scatola | zolfo | legnetto
+Sigaretta | fumare | tabacco | accendino | pacchetto | cenere
+Torcia | luce | buio | pile | batterie | accendere
+Batteria | pila | carica | energia | telefono | esaurita
+Caricabatterie | telefono | presa | cavo | spina | notte
+Presa | elettricità | spina | muro | corrente | attaccare
+Telecomando | televisione | canali | tasti | divano | pile
+Martello | chiodo | battere | attrezzo | picchiare | legno
+Cacciavite | Ikea | avvitare | attrezzo | croce | piatto
+Scala | salire | gradini | pioli | alto | scendere
+Chiodo | martello | muro | appendere | quadro | ferro
+Trapano | buco | muro | punta | rumore | attrezzo
+Lucchetto | chiudere | chiave | combinazione | bicicletta | catena
+Sacco della spazzatura | rifiuti | buttare | nero | bidone | pattumiera
+Cestino | rifiuti | carta | buttare | ufficio | gettare
+Quadro | parete | dipinto | cornice | appendere | arte
+Portachiavi | souvenir | anello | ciondolo | tasca | mazzo

@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taboo</title>
+<meta name="claude:search" content="Un gioco di parole Taboo in italiano da giocare in gruppo su un solo telefono. Due squadre si alternano: chi descrive deve far indovinare la parola senza usare le cinque parole proibite, con timer, passi e punteggio. Carte grandi e colorate in stile gioco da tavolo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: festosa, da serata tra amici, rumorosa ma ordinata
+   IDEA: la carta del gioco da tavolo tenuta in mano, con la clessidra
+   PICTURE: la carta stessa, grande, con fascia della parola e lista proibita
+   COLOUR/TYPE: rosso pomodoro dominante, inchiostro viola-notte, giallo acceso; Bungee + Nunito
+   LAYOUT: una colonna, carta al centro, tre pulsanti grandi in basso, timer in alto */
+:root{color-scheme:light dark;--bg:light-dark(#e8452c,#2a1020);--tab:light-dark(#fff8ee,#1b1530);--ink:light-dark(#1b1530,#fff3e6);--sub:light-dark(#5b5070,#c9b9d6);--y:#ffd23f;--g:#1fa36b;--r:#d7263d;--card:#fffaf2;--cink:#1b1530}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,.bung{font-family:Bungee,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer;border:0;border-radius:16px;min-height:48px;padding:12px 18px;font-weight:900}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.scr{display:none;min-height:100%;padding:max(16px,env(safe-area-inset-top)) 16px max(20px,env(safe-area-inset-bottom));max-width:560px;margin:0 auto;flex-direction:column;gap:16px}
+.scr.on{display:flex}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.logo{color:#fff;font-size:clamp(52px,16vw,84px);text-align:center;letter-spacing:.02em;text-shadow:0 5px 0 #1b1530;margin-top:8px}
+.tag{color:#fff;text-align:center;margin:-6px 0 4px;font-weight:700;opacity:.92}
+.panel{background:var(--tab);color:var(--ink);border-radius:22px;padding:18px;box-shadow:0 8px 0 rgba(0,0,0,.22)}
+.panel h2{font-size:20px;margin-bottom:12px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+label{display:block;font-weight:700;font-size:14px;color:var(--sub);margin-bottom:4px}
+input,select{width:100%;font:700 16px Nunito,sans-serif;padding:12px;border-radius:12px;border:2px solid color-mix(in srgb,var(--ink) 20%,transparent);background:transparent;color:var(--ink);min-height:48px}
+select option{color:#1b1530}
+.field{margin-bottom:12px}
+.big{background:var(--y);color:#1b1530;font-size:20px;width:100%;box-shadow:0 6px 0 #b8901a;font-family:Bungee,sans-serif;font-weight:400}
+.big:active{transform:translateY(4px);box-shadow:0 2px 0 #b8901a}
+.rules{font-size:15px;color:var(--sub);margin:0;padding-left:20px}
+.rules li{margin-bottom:4px}
+.team{border-bottom:2px dashed color-mix(in srgb,var(--ink) 15%,transparent);margin-bottom:14px;padding-bottom:4px}
+.players{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-bottom:12px}
+.players input{padding:10px;min-height:44px}
+.note{font-size:14px;color:var(--sub);margin:0;font-weight:700}
+.mb{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.sb{background:#1b1530;color:#fff;font-size:15px;min-height:44px;padding:10px 14px;flex:1 1 auto}
+:root[data-theme=dark] .sb,.sb{box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--ink) 25%,transparent)}
+.sbw{background:transparent;color:var(--r)}
+details{margin-top:8px}summary{cursor:pointer;font-weight:900;min-height:44px;display:flex;align-items:center}
+.ul{font-size:14px;color:var(--sub);margin:0}
+.rw{background:rgba(0,0,0,.25);border-radius:12px;padding:0 12px}.rw:not(:empty){padding:10px 12px}
+.desc{display:inline-block;background:#1b1530;color:var(--y);padding:8px 16px;border-radius:99px;font-weight:900;font-size:18px;margin:0 auto}
+</style>
+<section class="scr on" id="setup">
+  <h1 class="logo">TABOO</h1>
+  <p class="tag">Fai indovinare la parola, senza dire quelle proibite</p>
+  <div class="panel">
+    <h2>Squadre</h2>
+    <div class="team">
+      <div class="row">
+        <div class="field"><label for="t1">Nome squadra 1</label><input id="t1" value="Rossi" maxlength="18"></div>
+        <div class="field"><label for="n1">Componenti</label><select id="n1" class="nsel" data-t="1"></select></div>
+      </div>
+      <div class="players" id="p1"></div>
+    </div>
+    <div class="team">
+      <div class="row">
+        <div class="field"><label for="t2">Nome squadra 2</label><input id="t2" value="Blu" maxlength="18"></div>
+        <div class="field"><label for="n2">Componenti</label><select id="n2" class="nsel" data-t="2"></select></div>
+      </div>
+      <div class="players" id="p2"></div>
+    </div>
+    <h2>Regole della partita</h2>
+    <div class="row">
+      <div class="field"><label for="dur">Tempo per turno</label>
+        <select id="dur"><option value="45">45 secondi</option><option value="60" selected>60 secondi</option><option value="90">90 secondi</option><option value="120">2 minuti</option></select></div>
+      <div class="field"><label for="rounds">Giri</label>
+        <select id="rounds"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></div>
+      <div class="field"><label for="pass">Passi</label>
+        <select id="pass"><option value="0">Nessuno</option><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="5">5</option><option value="8">8</option><option value="10">10</option><option value="99">Illimitati</option></select></div>
+      <div class="field"><label for="pmode">Passi validi</label>
+        <select id="pmode"><option value="turno" selected>Per turno</option><option value="giro">Per giro</option></select></div>
+      <div class="field"><label for="snd">Suoni</label>
+        <select id="snd"><option value="1" selected>Attivi</option><option value="0">Spenti</option></select></div>
+    </div>
+    <p class="note" id="info"></p>
+  </div>
+  <button class="big" id="go">Inizia la partita</button>
+  <div class="panel">
+    <h2>Memoria parole</h2>
+    <p class="note" id="memTxt"></p>
+    <p class="note">Le parole uscite non vengono più proposte, anche nelle partite successive.</p>
+    <div class="mb">
+      <button class="sb" id="genBtn" hidden>Crea 40 carte nuove</button>
+      <button class="sb" id="copyBtn">Copia parole uscite</button>
+      <button class="sb sbw" id="resetBtn">Azzera memoria</button>
+    </div>
+    <p class="note" id="memMsg" aria-live="polite"></p>
+    <details><summary>Vedi le parole uscite</summary><p class="ul" id="usedList"></p></details>
+  </div>
+  <div class="panel">
+    <h2>Come si gioca</h2>
+    <ul class="rules">
+      <li>Un giocatore descrive la parola alla sua squadra senza dire le 5 parole proibite, né parti o derivati della parola.</li>
+      <li>Niente gesti, suoni o rime. Parola indovinata: +1.</li>
+      <li>Gli avversari guardano lo schermo: se senti una parola vietata, premi <b>Taboo</b>: −1.</li>
+      <li>Passo: carta saltata, nessun punto.</li>
+      <li>In un giro tutti i componenti descrivono una volta, a rotazione. Se una squadra è più piccola, qualcuno descrive due volte.</li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.score{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;color:#fff;text-align:center}
+.score .n{font-family:Bungee,sans-serif;font-size:40px;line-height:1;text-shadow:0 3px 0 #1b1530}
+.score .t{font-weight:900;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.score .act{background:rgba(255,255,255,.18);border-radius:14px;padding:6px 4px}
+.score .vs{font-family:Bungee,sans-serif;opacity:.7}
+.ready{text-align:center;color:#fff;flex:1;display:flex;flex-direction:column;justify-content:center;gap:14px}
+.ready h2{font-size:clamp(32px,10vw,48px);text-shadow:0 4px 0 #1b1530;text-wrap:balance}
+.ready p{margin:0;font-weight:700;font-size:17px}
+.ghost{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6)}
+</style>
+<section class="scr" id="ready">
+  <div class="score" id="sc1"></div>
+  <div class="ready">
+    <p id="rdRound"></p>
+    <h2 id="rdTeam"></h2>
+    <p><span class="desc" id="rdDesc"></span></p>
+    <p id="rdPass"></p>
+    <p id="rdWarn" class="rw"></p>
+    <button class="ghost" id="genBtn2" hidden style="align-self:center">Crea 40 carte nuove</button>
+    <p>Passa il telefono a chi descrive.<br>Gli avversari controllano le parole proibite.</p>
+  </div>
+  <button class="big" id="startTurn">Via! ▶</button>
+  <button class="ghost" id="quit1">Termina partita</button>
+</section>
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#fff}
+.top .who{font-weight:900;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.top .pts{font-family:Bungee,sans-serif;font-size:22px;white-space:nowrap}
+.timer{position:relative;height:16px;background:rgba(0,0,0,.25);border-radius:99px;overflow:hidden}
+.timer i{position:absolute;inset:0 auto 0 0;background:var(--y);border-radius:99px;transition:width 1s linear}
+.timer.low i{background:#fff}
+.clock{font-family:Bungee,sans-serif;color:#fff;font-size:34px;text-align:center;line-height:1;text-shadow:0 3px 0 #1b1530}
+.clock.low{animation:pulse .5s infinite alternate}
+@keyframes pulse{to{transform:scale(1.12)}}
+.card{background:var(--card);color:var(--cink);border-radius:26px;box-shadow:0 10px 0 #1b1530,0 20px 40px rgba(0,0,0,.25);overflow:hidden;flex:1;display:flex;flex-direction:column;min-height:330px;transition:transform .18s}
+.card.flash-ok{transform:translateY(-6px) rotate(-1.5deg)}
+.card.flash-no{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-10px)}50%{transform:translateX(10px)}75%{transform:translateX(-6px)}}
+.card .head{background:#1b1530;color:var(--y);text-align:center;padding:26px 14px 22px;position:relative}
+.card .head small{display:block;color:#fff;opacity:.6;font-weight:700;font-size:13px;margin-bottom:6px}
+.card .word{font-family:Bungee,sans-serif;font-size:clamp(28px,9vw,42px);line-height:1.05;text-wrap:balance;overflow-wrap:anywhere}
+.card ul{list-style:none;margin:0;padding:10px 18px 18px;display:flex;flex-direction:column;justify-content:space-evenly;flex:1}
+.card li{font-weight:900;font-size:clamp(20px,6vw,26px);text-align:center;padding:8px 0;border-bottom:2px dashed #e6d9c6}
+.card li:last-child{border:0}
+.acts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.acts button{min-height:72px;font-size:16px;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;line-height:1.1}
+.acts button b{font-family:Bungee,sans-serif;font-weight:400;font-size:17px}
+.acts button span{font-size:13px;opacity:.85}
+.b-no{background:var(--r);box-shadow:0 5px 0 #8e1426}
+.b-pass{background:#5b5070;box-shadow:0 5px 0 #2e2640}
+.b-ok{background:var(--g);box-shadow:0 5px 0 #0d6a42}
+.acts button:active{transform:translateY(3px);box-shadow:none}
+.acts button:disabled{opacity:.4;cursor:not-allowed}
+.small{display:flex;justify-content:center;gap:10px}
+.small button{min-height:44px;padding:8px 14px;font-size:14px}
+</style>
+<section class="scr" id="play">
+  <div class="top"><div class="who" id="plTeam"></div><div class="pts" id="plPts">+0</div></div>
+  <div class="timer" id="bar"><i id="barIn"></i></div>
+  <div class="clock" id="clock">60</div>
+  <article class="card" id="card" aria-live="polite">
+    <div class="head"><small>Fai indovinare</small><div class="word" id="word"></div></div>
+    <ul id="forb"></ul>
+  </article>
+  <div class="acts">
+    <button class="b-no" id="bNo"><b>Taboo</b><span>−1</span></button>
+    <button class="b-pass" id="bPass"><b>Passo</b><span id="passLeft"></span></button>
+    <button class="b-ok" id="bOk"><b>Presa!</b><span>+1</span></button>
+  </div>
+  <div class="small"><button class="ghost" id="pause">Pausa</button><button class="ghost" id="undo">Annulla ultima</button></div>
+</section>
+
+<style>
+.sum{background:var(--tab);color:var(--ink);border-radius:22px;padding:18px;box-shadow:0 8px 0 rgba(0,0,0,.22)}
+.sum h2{font-size:24px;margin-bottom:4px}
+.sum .tot{font-weight:900;color:var(--sub);margin:0 0 12px}
+.list{list-style:none;margin:0;padding:0;max-height:46vh;overflow:auto}
+.list li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 12%,transparent);font-weight:700}
+.list li:last-child{border:0}
+.pill{font-size:13px;font-weight:900;padding:6px 10px;border-radius:99px;color:#fff;white-space:nowrap;min-height:32px}
+.p-ok{background:var(--g)}.p-no{background:var(--r)}.p-pass{background:#5b5070}
+.hint{font-size:13px;color:var(--sub);margin:10px 0 0}
+.empty{color:var(--sub);font-weight:700;padding:10px 0}
+.paused{position:fixed;inset:0;background:rgba(27,21,48,.92);display:none;flex-direction:column;align-items:center;justify-content:center;gap:16px;color:#fff;z-index:5;padding:24px}
+.paused.on{display:flex}
+.paused h2{font-size:40px}
+</style>
+<section class="scr" id="summary">
+  <div class="score" id="sc2"></div>
+  <div class="sum">
+    <h2 id="sumTitle">Tempo scaduto!</h2>
+    <p class="tot" id="sumTot"></p>
+    <ul class="list" id="sumList"></ul>
+    <p class="hint">Tocca un risultato per correggerlo.</p>
+  </div>
+  <button class="big" id="next">Avanti</button>
+</section>
+
+<section class="scr" id="final">
+  <h1 class="logo" style="font-size:clamp(40px,12vw,64px)">FINE!</h1>
+  <div class="ready" style="flex:0">
+    <h2 id="winner"></h2>
+  </div>
+  <div class="score" id="sc3"></div>
+  <button class="big" id="again">Rivincita</button>
+  <button class="ghost" id="toSetup">Nuova partita</button>
+</section>
+
+<div class="paused" id="pausedBox">
+  <h2>In pausa</h2>
+  <p>La carta è nascosta.</p>
+  <button class="big" id="resume" style="max-width:320px">Riprendi</button>
+  <button class="ghost" id="endTurn" style="max-width:320px;width:100%">Chiudi il turno</button>
+</div>
+
+<script>
+{
+const RAW=`Spiaggia|mare|sabbia|ombrellone|estate|costume
+Pizza|mozzarella|pomodoro|forno|Napoli|margherita
+Calcio|pallone|gol|squadra|stadio|partita
+Caffè|tazzina|bar|espresso|moka|zucchero
+Scuola|maestra|banco|compiti|studenti|lezione
+Natale|Babbo|regali|albero|dicembre|presepe
+Telefono|chiamare|cellulare|squillo|numero|smartphone
+Gatto|miao|felino|topo|baffi|animale
+Cane|abbaiare|guinzaglio|osso|cuccia|animale
+Ospedale|medico|infermiere|malato|letto|pronto soccorso
+Aereo|volare|pilota|aeroporto|ali|viaggio
+Treno|binario|stazione|biglietto|vagone|ferrovia
+Pioggia|ombrello|acqua|nuvole|gocce|bagnato
+Sole|caldo|luce|estate|stella|cielo
+Luna|notte|satellite|piena|cielo|astronauta
+Montagna|neve|vetta|scalare|alta|sci
+Libro|leggere|pagine|autore|biblioteca|romanzo
+Cinema|film|schermo|popcorn|biglietto|attore
+Matrimonio|sposi|anello|chiesa|abito|nozze
+Compleanno|torta|candeline|auguri|festa|anni
+Gelato|cono|coppetta|freddo|gusti|estate
+Dentista|denti|carie|trapano|bocca|studio
+Chitarra|corde|suonare|strumento|accordi|musica
+Pasta|spaghetti|sugo|acqua|cuocere|al dente
+Bicicletta|pedali|ruote|sella|pedalare|catena
+Vulcano|lava|eruzione|Etna|Vesuvio|cratere
+Fantasma|spirito|lenzuolo|paura|castello|morto
+Pirata|nave|tesoro|benda|uncino|mare
+Orologio|ore|tempo|lancette|polso|sveglia
+Specchio|riflesso|immagine|vetro|guardarsi|bagno
+Frigorifero|freddo|cucina|cibo|freezer|elettrodomestico
+Vampiro|sangue|Dracula|denti|notte|aglio
+Rossetto|labbra|trucco|rosso|donna|bacio
+Tartaruga|guscio|lenta|rettile|mare|Ninja
+Formaggio|latte|parmigiano|mozzarella|grattugiato|topo
+Venezia|gondola|canali|laguna|carnevale|San Marco
+Roma|capitale|Colosseo|Papa|Lazio|Tevere
+Ascensore|piano|salire|scendere|bottone|palazzo
+Neve|bianca|fredda|inverno|fiocchi|pupazzo
+Poliziotto|arresto|ladro|divisa|legge|sirena
+Pompiere|fuoco|incendio|idrante|camion|spegnere
+Cuoco|cucina|ristorante|chef|piatti|ricetta
+Zanzara|puntura|prurito|insetto|estate|ronzio
+Ape|miele|pungere|alveare|insetto|fiore
+Farfalla|ali|bruco|colori|volare|insetto
+Elefante|proboscide|grande|Africa|zanne|orecchie
+Giraffa|collo|lungo|macchie|Africa|alta
+Leone|re|savana|criniera|ruggire|felino
+Squalo|denti|mare|pinna|pericoloso|pesce
+Ombrello|pioggia|aprire|bagnarsi|manico|riparare
+Occhiali|vista|lenti|naso|vedere|sole
+Chiave|porta|serratura|aprire|mazzo|casa
+Letto|dormire|cuscino|lenzuola|camera|materasso
+Doccia|acqua|lavarsi|bagno|sapone|shampoo
+Spazzolino|denti|dentifricio|lavare|bocca|setole
+Computer|tastiera|mouse|schermo|internet|portatile
+Internet|rete|web|sito|connessione|online
+Televisione|schermo|canale|telecomando|programma|guardare
+Radio|ascoltare|musica|stazione|canzone|frequenza
+Supermercato|spesa|carrello|cassa|prodotti|comprare
+Banca|soldi|conto|bancomat|prestito|sportello
+Ristorante|mangiare|cameriere|menù|conto|tavolo
+Vacanza|ferie|viaggio|estate|mare|riposo
+Valigia|viaggio|vestiti|bagaglio|aeroporto|ruote
+Bussola|nord|ago|direzione|orientarsi|sud
+Fiore|petali|profumo|giardino|rosa|stelo
+Albero|foglie|rami|tronco|radici|bosco
+Mela|frutto|rossa|Biancaneve|verde|torsolo
+Banana|gialla|frutto|scimmia|buccia|tropicale
+Uovo|gallina|tuorlo|albume|guscio|frittata
+Pane|forno|farina|fornaio|panino|mollica
+Vino|uva|rosso|bianco|bicchiere|cantina
+Birra|schiuma|boccale|luppolo|pub|bionda
+Calendario|giorni|mesi|anno|data|settimana
+Scacchi|re|regina|scacchiera|pedone|mossa
+Carte da gioco|mazzo|giocare|poker|scopa|asso
+Dado|lanciare|facce|numeri|gioco|sei
+Palloncino|aria|gonfiare|festa|scoppiare|elio
+Arcobaleno|colori|pioggia|cielo|sole|sette
+Temporale|tuoni|fulmini|pioggia|nuvole|vento
+Fuoco|fiamme|caldo|bruciare|legna|accendino
+Sedia|sedersi|gambe|tavolo|schienale|mobile
+Finestra|vetro|aprire|vista|tende|casa
+Giardino|piante|fiori|erba|prato|giardiniere
+Piscina|nuotare|acqua|tuffo|cloro|costume
+Palestra|allenamento|pesi|sport|muscoli|fitness
+Maratona|correre|chilometri|gara|traguardo|corsa
+Olimpiadi|medaglia|oro|sport|anelli|giochi
+Strega|scopa|magia|cappello|Halloween|pozione
+Drago|fuoco|ali|fiaba|cavaliere|sputare
+Principessa|castello|principe|corona|re|fiaba
+Robot|macchina|metallo|automa|intelligenza|androide
+Astronauta|spazio|razzo|Luna|tuta|NASA
+Dinosauro|estinto|preistoria|fossile|T-Rex|Jurassic
+Selfie|foto|telefono|scattare|Instagram|faccia
+Nonna|anziana|nipoti|famiglia|mamma|nonno
+Sognare|dormire|notte|incubo|letto|sogno
+Ridere|risata|divertente|barzelletta|sorriso|scherzo
+Ballare|danza|musica|discoteca|passi|ballerino
+Cantare|voce|canzone|musica|cantante|karaoke
+Bacio|labbra|amore|baciare|coppia|guancia
+Sanremo|festival|canzone|Liguria|Ariston|febbraio
+Carnevale|maschere|coriandoli|Venezia|costumi|febbraio
+Befana|Epifania|scopa|calze|carbone|gennaio
+Ferragosto|agosto|vacanza|estate|quindici|festa
+Lasagna|pasta|besciamella|ragù|forno|strati
+Tiramisù|mascarpone|caffè|savoiardi|dolce|cacao
+Nutella|cioccolato|nocciole|spalmabile|barattolo|pane
+Panettone|Natale|dolce|Milano|canditi|uvetta
+Semaforo|rosso|verde|giallo|strada|incrocio
+Autostrada|casello|pedaggio|corsia|auto|velocità
+Parcheggio|auto|posto|macchina|parcheggiare|multa
+Mondiali|calcio|Coppa|nazionali|squadre|FIFA
+Tennis|racchetta|pallina|rete|Sinner|campo
+Ciclismo|bici|Giro|tappa|maglia rosa|corridore
+Formula Uno|Ferrari|gara|pilota|pista|Gran Premio
+Museo|quadri|arte|mostra|opere|visita
+Gondola|Venezia|gondoliere|remo|canale|barca
+Torre di Pisa|pendente|Toscana|storta|campanile|Pisa
+Postino|lettere|posta|consegnare|pacchi|buca
+Parrucchiere|capelli|taglio|forbici|piega|phon
+Barbiere|barba|rasoio|capelli|baffi|taglio
+Mal di testa|dolore|aspirina|emicrania|tempie|testa
+Sbadiglio|sonno|bocca|stanco|noia|aprire
+Starnuto|naso|raffreddore|etciù|salute|allergia
+Pigiama|dormire|notte|letto|vestito|camicia da notte
+Sveglia|mattina|suonare|svegliarsi|orologio|presto
+Cappuccino|latte|caffè|schiuma|colazione|bar
+Cornetto|brioche|colazione|bar|crema|cappuccino
+Aperitivo|spritz|stuzzichini|bar|sera|drink
+Karaoke|cantare|microfono|canzoni|testo|stonato
+Tatuaggio|pelle|inchiostro|ago|disegno|tatuatore
+Biblioteca|libri|prestito|silenzio|leggere|scaffali
+Cimitero|morti|tombe|lapidi|fiori|sepolto
+Fantacalcio|asta|giocatori|squadra|voti|lega
+Ikea|mobili|svedese|montare|polpette|negozio
+Netflix|serie|film|streaming|abbonamento|guardare
+WhatsApp|messaggi|chat|spunte|gruppo|telefono
+Password|segreta|accesso|codice|account|dimenticare`;
+const CARDS=RAW.trim().split('\n').map(l=>{const p=l.split('|');return{w:p[0],f:p.slice(1)}});
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+let S={},deck=[],turn=null,tick=null,ctx=null;
+
+/* remember settings */
+const saved=store.get('taboo-set',null)||{};
+const opts=[2,3,4,5,6,7,8,9,10].map(n=>`<option value="${n}">${n}</option>`).join('');
+$('n1').innerHTML=opts;$('n2').innerHTML=opts;
+['t1','t2','dur','rounds','pass','pmode','snd','n1','n2'].forEach(k=>{if(saved[k]!=null)$(k).value=saved[k]});
+const pNames={1:saved.p1||[],2:saved.p2||[]};
+function renderPlayers(t){
+  const box=$('p'+t),n=+$('n'+t).value;
+  const cur=[...box.querySelectorAll('input')].map(i=>i.value);
+  cur.forEach((v,i)=>pNames[t][i]=v);
+  box.innerHTML=Array.from({length:n},(_,i)=>`<input aria-label="Giocatore ${i+1} squadra ${t}" maxlength="16" placeholder="Giocatore ${i+1}" value="${esc(pNames[t][i]||'')}">`).join('');
+  info();
+}
+function info(){
+  const a=+$('n1').value,b=+$('n2').value,g=+$('rounds').value,m=Math.max(a,b);
+  const p=$('pass').value,pm=$('pmode').value;
+  const pt=p==='99'?'Passi illimitati':p==='0'?'Nessun passo':`${p} pass${p==='1'?'o':'i'} ${pm==='giro'?'per squadra in ogni giro (condivisi tra i turni del giro)':'per ogni turno'}`;
+  $('info').textContent=`Ogni squadra gioca ${m} turn${m>1?'i':'o'} per giro, ${g*m} in tutto. ${pt}.`;
+}
+document.querySelectorAll('.nsel').forEach(s=>s.addEventListener('change',()=>renderPlayers(s.dataset.t)));
+['rounds','pass','pmode'].forEach(k=>$(k).addEventListener('change',info));
+renderPlayers(1);renderPlayers(2);
+const playerList=t=>[...$('p'+t).querySelectorAll('input')].map((i,k)=>i.value.trim()||`Giocatore ${k+1}`);
+
+function show(id){document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id===id));window.scrollTo(0,0)}
+
+/* ---- memoria delle parole uscite: salvata nel database dell'artifact (e in locale come riserva) ---- */
+const key=w=>String(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const BASE=CARDS.length;
+CARDS.forEach(c=>c.k=key(c.w));
+let USED=new Set();
+{let u=store.get('taboo-used',[]);if(u.length&&typeof u[0]==='number')u=u.map(i=>CARDS[i]&&CARDS[i].k).filter(Boolean);USED=new Set(u.filter(x=>typeof x==='string'))}
+function addCards(list){
+  let n=0;const have=new Set(CARDS.map(c=>c.k));
+  for(const c of list||[]){
+    if(!c||typeof c.w!=='string'||!Array.isArray(c.f))continue;
+    const w=c.w.trim().slice(0,40),k=key(w);if(!k||have.has(k))continue;
+    const f=c.f.filter(x=>typeof x==='string').map(x=>x.trim().slice(0,30)).filter(Boolean).slice(0,5);
+    if(f.length<5)continue;
+    CARDS.push({w,f,k});have.add(k);n++;
+  }
+  return n;
+}
+addCards(store.get('taboo-extra',[]));
+function saveLocal(){store.set('taboo-used',[...USED]);store.set('taboo-extra',CARDS.slice(BASE).map(c=>({w:c.w,f:c.f})))}
+let DB=null,SAMPLE=null;
+function markUsed(i){
+  const c=CARDS[i];if(USED.has(c.k))return;
+  USED.add(c.k);saveLocal();
+  if(DB)DB.collection('used').doc(c.k).set({w:c.w,at:Date.now()}).catch(()=>{});
+  memInfo();
+}
+const fresh=()=>CARDS.filter(c=>!USED.has(c.k)).length;
+function memInfo(){
+  const f=fresh();
+  $('memTxt').textContent=`${f} parole mai uscite su ${CARDS.length} · ${USED.size} già uscite${DB?' (salvate)':' (salvate solo su questo dispositivo)'}`;
+  $('usedList').textContent=USED.size?CARDS.filter(c=>USED.has(c.k)).map(c=>c.w).join(', '):'Nessuna parola uscita finora.';
+  const low=f<15;
+  $('rdWarn').textContent=f===0?'Parole nuove finite: ora escono parole già viste. Crea carte nuove.':low?`Restano solo ${f} parole mai uscite.`:'';
+  $('genBtn2').hidden=!(low&&SAMPLE);
+}
+const timeout=(p,ms)=>Promise.race([p,new Promise((_,r)=>setTimeout(()=>r(new Error('timeout')),ms))]);
+(async()=>{
+  if(!(window.claude&&typeof window.claude.use==='function'))return;
+  try{SAMPLE=await claude.use('sample')}catch(e){}
+  $('genBtn').hidden=!SAMPLE;memInfo();
+  try{
+    const db=await claude.use('db');if(!db)return;
+    const [u,c]=await timeout(Promise.all([db.collection('used').get(),db.collection('cards').get()]),10000);
+    DB=db;
+    addCards(c.docs.map(d=>d.data()));
+    u.docs.forEach(d=>{const x=d.data();if(x&&typeof x.w==='string')USED.add(key(x.w))});
+    saveLocal();memInfo();
+    const ru=new Set(u.docs.map(d=>d.id)),rc=new Set(c.docs.map(d=>d.id));
+    for(const k of USED)if(!ru.has(k)){const cd=CARDS.find(x=>x.k===k);await db.collection('used').doc(k).set({w:cd?cd.w:k,at:Date.now()}).catch(()=>{})}
+    for(const cd of CARDS.slice(BASE))if(!rc.has(cd.k))await db.collection('cards').doc(cd.k).set({w:cd.w,f:cd.f}).catch(()=>{});
+  }catch(e){memInfo()}
+})();
+
+async function generate(btn){
+  if(!SAMPLE)return;
+  const lbl=btn.textContent;btn.disabled=true;btn.textContent='Sto creando le carte…';$('memMsg').textContent='';
+  const prompt=`Crea 40 nuove carte per il gioco Taboo in italiano. Ogni carta ha una parola da indovinare (nota a un pubblico italiano adulto, al massimo due parole) e 5 parole proibite: le più ovvie che si userebbero per descriverla, senza ripetere la parola stessa. Varia gli argomenti: oggetti, luoghi, cibi, mestieri, sport, animali, azioni, cultura e tradizioni italiane, tecnologia. Non usare come parola da indovinare nessuna di queste, perché sono già nel mazzo: ${CARDS.map(c=>c.w).join(', ')}. Rispondi solo con un array JSON, senza altro testo, nella forma [{"w":"parola","f":["p1","p2","p3","p4","p5"]}].`;
+  try{
+    const r=await SAMPLE(prompt,{modelTier:'default'});
+    const m=(r.text||'').match(/\[[\s\S]*\]/);
+    const list=m?JSON.parse(m[0]):[];
+    const before=CARDS.length,n=addCards(list);
+    saveLocal();deck=[];
+    if(DB)for(const cd of CARDS.slice(before))await DB.collection('cards').doc(cd.k).set({w:cd.w,f:cd.f}).catch(()=>{});
+    $('memMsg').textContent=n?`Aggiunte ${n} carte nuove.`:'Non sono riuscito a creare carte nuove, riprova.';
+  }catch(e){
+    $('memMsg').textContent=e&&e.code==='rate_limited'?'Troppe richieste: riprova tra qualche minuto.':'Non sono riuscito a creare carte nuove, riprova.';
+  }
+  btn.disabled=false;btn.textContent=lbl;memInfo();
+}
+
+/* deck: le parole già uscite (in qualsiasi partita) non tornano finché ce ne sono di nuove */
+function draw(){
+  if(!deck.length){
+    const seen=S.seen||[];
+    let pool=CARDS.map((_,i)=>i).filter(i=>!USED.has(CARDS[i].k)&&!seen.includes(i));
+    if(!pool.length)pool=CARDS.map((_,i)=>i).filter(i=>!seen.includes(i));
+    if(!pool.length){S.seen=[];pool=CARDS.map((_,i)=>i)}
+    for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]]}
+    deck=pool;
+  }
+  const i=deck.pop();
+  if(S.seen&&!S.seen.includes(i))S.seen.push(i);
+  markUsed(i);
+  return i;
+}
+
+$('genBtn').onclick=e=>generate(e.currentTarget);
+$('genBtn2').onclick=e=>generate(e.currentTarget);
+$('copyBtn').onclick=async()=>{
+  const t=CARDS.filter(c=>USED.has(c.k)).map(c=>c.w).join(', ');
+  try{await navigator.clipboard.writeText(t);$('memMsg').textContent='Elenco copiato.'}catch(e){$('memMsg').textContent='Copia non riuscita: apri "Vedi le parole uscite" e selezionale.'}
+};
+let resetArm=0;
+$('resetBtn').onclick=async e=>{
+  const b=e.currentTarget;
+  if(!resetArm){resetArm=setTimeout(()=>{resetArm=0;b.textContent='Azzera memoria'},4000);b.textContent='Tocca di nuovo per confermare';return}
+  clearTimeout(resetArm);resetArm=0;b.textContent='Azzera memoria';
+  USED.clear();saveLocal();deck=[];memInfo();$('memMsg').textContent='Memoria azzerata.';
+  if(DB){try{const u=await DB.collection('used').get();for(const d of u.docs)await DB.collection('used').doc(d.id).delete()}catch(err){}}
+};
+memInfo();
+
+/* sounds */
+function beep(f,d,type='sine',vol=.2){
+  if(S.snd!=='1')return;
+  try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+    const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.value=f;
+    g.gain.setValueAtTime(vol,ctx.currentTime);g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+d);
+    o.connect(g).connect(ctx.destination);o.start();o.stop(ctx.currentTime+d)}catch(e){}
+}
+const sOk=()=>{beep(660,.12);setTimeout(()=>beep(990,.18),90)};
+const sNo=()=>beep(120,.45,'sawtooth',.25);
+const sPass=()=>beep(400,.12,'triangle');
+const sEnd=()=>{beep(220,.9,'square',.22)};
+
+function scoreHTML(){
+  return S.teams.map((t,i)=>`<div class="${i===S.cur?'act':''}"><div class="n">${t.score}</div><div class="t">${esc(t.name)}</div></div>`).join('<div class="vs">vs</div>');
+}
+
+function startGame(){
+  const P1=playerList(1),P2=playerList(2),per=Math.max(P1.length,P2.length);
+  S={teams:[{name:$('t1').value.trim()||'Squadra 1',score:0,players:P1,passLeft:0},{name:$('t2').value.trim()||'Squadra 2',score:0,players:P2,passLeft:0}],
+     dur:+$('dur').value,giri:+$('rounds').value,per,rounds:+$('rounds').value*per,pass:+$('pass').value,pmode:$('pmode').value,snd:$('snd').value,cur:0,round:1,seen:[]};
+  deck=[];
+  const o={};['t1','t2','dur','rounds','pass','pmode','snd','n1','n2'].forEach(k=>o[k]=$(k).value);
+  o.p1=[...$('p1').querySelectorAll('input')].map(i=>i.value);o.p2=[...$('p2').querySelectorAll('input')].map(i=>i.value);
+  store.set('taboo-set',o);
+  readyScreen();
+}
+
+function readyScreen(){
+  $('sc1').innerHTML=scoreHTML();
+  const T=S.teams[S.cur],g=Math.ceil(S.round/S.per),k=(S.round-1)%S.per;
+  if(S.pmode==='giro'&&k===0&&!T.giroSet){T.passLeft=S.pass;T.giroSet=g}
+  if(S.pmode==='giro'&&T.giroSet!==g){T.passLeft=S.pass;T.giroSet=g}
+  $('rdRound').textContent=`Giro ${g} di ${S.giri} · turno ${k+1} di ${S.per}`;
+  $('rdTeam').textContent=`Tocca a: ${T.name}`;
+  $('rdDesc').textContent=`Descrive: ${T.players[(S.round-1)%T.players.length]}`;
+  $('rdPass').textContent=S.pass>=99?'Passi illimitati':S.pass===0?'Nessun passo':S.pmode==='giro'?`Passi rimasti in questo giro: ${T.passLeft}`:`Passi per questo turno: ${S.pass}`;
+  show('ready');
+}
+
+function startTurn(){
+  const T=S.teams[S.cur];
+  turn={left:S.dur,log:[],passes:S.pmode==='giro'?T.passLeft:S.pass,card:null,paused:false};
+  $('plTeam').textContent=`${T.name} · ${T.players[(S.round-1)%T.players.length]}`;
+  show('play');
+  nextCard();updPlay();
+  beep(880,.15);
+  tick=setInterval(()=>{
+    if(turn.paused)return;
+    turn.left--;
+    if(turn.left<=5&&turn.left>0)beep(1200,.08,'square',.12);
+    updPlay();
+    if(turn.left<=0)endTurn(true);
+  },1000);
+}
+
+function nextCard(){
+  turn.card=draw();
+  const c=CARDS[turn.card];
+  $('word').textContent=c.w;
+  $('forb').innerHTML=c.f.map(x=>`<li>${esc(x)}</li>`).join('');
+}
+
+function updPlay(){
+  const pts=turn.log.reduce((a,l)=>a+(l.r==='ok'?1:l.r==='no'?-1:0),0);
+  $('plPts').textContent=(pts>=0?'+':'')+pts;
+  $('clock').textContent=Math.max(0,turn.left);
+  const low=turn.left<=10;
+  $('clock').classList.toggle('low',low);$('bar').classList.toggle('low',low);
+  $('barIn').style.width=(Math.max(0,turn.left)/S.dur*100)+'%';
+  const unl=S.pass>=99;
+  $('passLeft').textContent=unl?'illimitati':`restano ${turn.passes}${S.pmode==='giro'?' nel giro':''}`;
+  $('bPass').disabled=!unl&&turn.passes<=0;
+  $('undo').disabled=!turn.log.length;
+}
+
+function mark(r){
+  if(!turn||turn.left<=0)return;
+  if(r==='pass'){if(S.pass<99){if(turn.passes<=0)return;turn.passes--}sPass()}
+  if(r==='ok')sOk();if(r==='no')sNo();
+  turn.log.push({i:turn.card,r});
+  const card=$('card');card.classList.remove('flash-ok','flash-no');void card.offsetWidth;
+  card.classList.add(r==='no'?'flash-no':'flash-ok');setTimeout(()=>card.classList.remove('flash-ok'),180);
+  nextCard();updPlay();
+}
+
+function undo(){
+  const l=turn.log.pop();if(!l)return;
+  if(l.r==='pass'&&S.pass<99)turn.passes++;
+  deck.push(turn.card);turn.card=l.i;
+  const c=CARDS[l.i];$('word').textContent=c.w;$('forb').innerHTML=c.f.map(x=>`<li>${esc(x)}</li>`).join('');
+  updPlay();
+}
+
+function endTurn(timeout){
+  clearInterval(tick);tick=null;$('pausedBox').classList.remove('on');
+  if(timeout)sEnd();
+  /* nessuna carta già vista in questo turno resta nel mazzo per la squadra dopo */
+  deck=deck.filter(i=>!S.seen.includes(i));
+  $('sumTitle').textContent=timeout?'Tempo scaduto!':'Turno chiuso';
+  renderSummary();show('summary');
+}
+
+const LBL={ok:['Presa','p-ok'],no:['Taboo','p-no'],pass:['Passo','p-pass']};
+function renderSummary(){
+  const pts=turn.log.reduce((a,l)=>a+(l.r==='ok'?1:l.r==='no'?-1:0),0);
+  $('sumTot').textContent=`${S.teams[S.cur].name}: ${pts>=0?'+':''}${pts} punti in questo turno`;
+  $('sumList').innerHTML=turn.log.length?turn.log.map((l,k)=>`<li><span>${esc(CARDS[l.i].w)}</span><button class="pill ${LBL[l.r][1]}" data-k="${k}">${LBL[l.r][0]}</button></li>`).join(''):'<li class="empty">Nessuna carta giocata.</li>';
+  const tmp=S.teams.map((t,i)=>({...t,score:t.score+(i===S.cur?pts:0)}));
+  $('sc2').innerHTML=tmp.map((t,i)=>`<div class="${i===S.cur?'act':''}"><div class="n">${t.score}</div><div class="t">${esc(t.name)}</div></div>`).join('<div class="vs">vs</div>');
+}
+
+function nextFromSummary(){
+  const pts=turn.log.reduce((a,l)=>a+(l.r==='ok'?1:l.r==='no'?-1:0),0);
+  S.teams[S.cur].score+=pts;
+  if(S.pmode==='giro'&&S.pass<99)S.teams[S.cur].passLeft=turn.passes;
+  turn=null;
+  if(S.cur===1){S.round++}
+  S.cur=1-S.cur;
+  if(S.round>S.rounds)return finish();
+  readyScreen();
+}
+
+function finish(){
+  const [a,b]=S.teams;
+  $('winner').textContent=a.score===b.score?'Pareggio!':`Vince ${(a.score>b.score?a:b).name}!`;
+  S.cur=-1;$('sc3').innerHTML=scoreHTML();
+  beep(523,.15);setTimeout(()=>beep(659,.15),150);setTimeout(()=>beep(784,.3),300);
+  show('final');
+}
+
+function quit(){if(S.teams)finish()}
+
+$('go').onclick=startGame;
+$('startTurn').onclick=()=>{beep(1,.01);startTurn()};
+$('bOk').onclick=()=>mark('ok');
+$('bNo').onclick=()=>mark('no');
+$('bPass').onclick=()=>mark('pass');
+$('undo').onclick=undo;
+$('pause').onclick=()=>{turn.paused=true;$('pausedBox').classList.add('on')};
+$('resume').onclick=()=>{turn.paused=false;$('pausedBox').classList.remove('on')};
+$('endTurn').onclick=()=>endTurn(false);
+$('next').onclick=nextFromSummary;
+$('quit1').onclick=quit;
+$('again').onclick=()=>{S.teams.forEach(t=>t.score=0);S.cur=0;S.round=1;S.seen=[];deck=[];S.teams.forEach(t=>{t.giroSet=0;t.passLeft=0});readyScreen()};
+$('toSetup').onclick=()=>show('setup');
+$('sumList').onclick=e=>{
+  const b=e.target.closest('button[data-k]');if(!b)return;
+  const l=turn.log[+b.dataset.k];l.r=l.r==='ok'?'no':l.r==='no'?'pass':'ok';renderSummary();
+};
+document.addEventListener('keydown',e=>{
+  if(!$('play').classList.contains('on')||turn?.paused)return;
+  if(e.key==='ArrowRight')mark('ok');else if(e.key==='ArrowLeft')mark('no');else if(e.key==='ArrowDown')mark('pass');
+});
+}
+</script>
+</body>
+</html>

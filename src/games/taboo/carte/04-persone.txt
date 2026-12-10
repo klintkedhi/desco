@@ -1,0 +1,107 @@
+# Mestieri e persone
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Medico | dottore | malato | ospedale | visita | ricetta
+Infermiere | ospedale | siringa | medico | assistere | pazienti
+Chirurgo | operazione | bisturi | sala operatoria | medico | camice
+Veterinario | animali | medico | cane | gatto | curare
+Farmacista | sciroppo | medicine | ricetta | camice | banco
+Avvocato | tribunale | difendere | legge | cliente | causa
+Giudice | tribunale | sentenza | martelletto | processo | legge
+Notaio | firma | atto | casa | testamento | rogito
+Ingegnere | progetto | calcoli | ponte | laurea | costruire
+Architetto | progetto | case | disegnare | edifici | Renzo Piano
+Muratore | mattoni | cemento | cantiere | costruire | casa
+Idraulico | tubi | acqua | lavandino | perdita | Super Mario
+Elettricista | corrente | fili | luce | impianto | scossa
+Falegname | trucioli | mobili | sega | pialla | Geppetto
+Meccanico | auto | officina | motore | riparare | olio
+Contadino | campi | trattore | coltivare | campagna | raccolto
+Pescatore | amo | barca | rete | canna | mare
+Panettiere | impasto | forno | notte | farina | fornaio
+Pizzaiolo | mozzarella | forno | impasto | Napoli | pizzeria
+Cameriere | ristorante | servire | ordinazione | vassoio | mancia
+Barista | bar | caffè | bancone | cocktail | cappuccino
+Commesso | negozio | vendere | cassa | clienti | aiutare
+Cassiere | resto | supermercato | scontrino | soldi | pagare
+Autista | guidare | autobus | patente | volante | trasportare
+Tassista | taxi | guidare | tassametro | corsa | passeggero
+Pilota | aereo | volare | cabina | comandante | cielo
+Hostess | aereo | volo | assistente | passeggeri | divisa
+Marinaio | nave | mare | barca | equipaggio | navigare
+Soldato | esercito | guerra | divisa | arma | militare
+Carabiniere | Arma | divisa | barzellette | caserma | legge
+Vigile urbano | multa | traffico | fischietto | comune | strada
+Spazzino | spazzatura | strade | pulire | netturbino | rifiuti
+Giardiniere | piante | fiori | prato | potare | siepe
+Maestra | scuola | elementari | bambini | insegnare | classe
+Professore | scuola | insegnare | studenti | lezione | voto
+Preside | scuola | capo | dirigente | studenti | ufficio
+Bidello | scuola | corridoio | pulire | collaboratore | campanella
+Studente | studiare | scuola | esami | libri | università
+Prete | chiesa | messa | parroco | confessione | don
+Suora | convento | religiosa | velo | monaca | chiesa
+Papa | Vaticano | Chiesa | Roma | pontefice | santità
+Re | sovrano | corona | trono | castello | scettro
+Regina | re | corona | Inghilterra | trono | Elisabetta
+Sindaco | comune | città | eletto | fascia tricolore | municipio
+Presidente | Repubblica | capo | Stato | eletto | Quirinale
+Giornalista | notizie | redazione | articolo | intervista | scrivere
+Fotografo | flash | posare | scattare | obiettivo | ritratto
+Attore | film | recitare | cinema | teatro | ruolo
+Regista | film | ciak | dirigere | cinema | set
+Cantante | Sanremo | voce | concerto | canzone | microfono
+Ballerina | danza | tutù | punte | ballare | classica
+Pittore | dipingere | quadro | pennello | tela | colori
+Scrittore | libri | scrivere | romanzo | autore | penna
+Poeta | poesie | versi | rime | Dante | scrivere
+Scienziato | laboratorio | esperimenti | Einstein | ricerca | camice
+Astronomo | stelle | telescopio | pianeti | cielo | spazio
+Detective | indagine | investigatore | Sherlock | lente | mistero
+Spia | segreto | 007 | agente | nascosto | missione
+Ladro | rubare | furto | scappare | polizia | refurtiva
+Pagliaccio | circo | naso rosso | ridere | trucco | clown
+Mago | trucchi | cappello | coniglio | bacchetta | magia
+Babysitter | bambini | badare | sera | genitori | pagata
+Influencer | social | follower | Instagram | sponsor | foto
+Youtuber | video | canale | iscritti | internet | caricare
+Programmatore | codice | computer | software | informatico | bug
+Dj | musica | discoteca | console | mixare | dischi
+Arbitro | fischietto | partita | cartellino | calcio | regole
+Allenatore | squadra | mister | fischietto | panchina | tattica
+Portiere | parare | numero uno | guanti | calcio | rigore
+Bagnino | spiaggia | salvare | mare | fischietto | torretta
+Postina | lettere | busta | consegnare | donna | pacchi
+Sarta | cucire | vestiti | ago | stoffa | misure
+Calzolaio | scarpe | riparare | suole | tacchi | bottega
+Orologiaio | svizzero | riparare | lancette | ingranaggi | tempo
+Gioielliere | diamanti | oro | anelli | negozio | preziosi
+Macellaio | carne | coltello | bottega | bistecche | mannaia
+Pescivendolo | orate | mercato | banco | fresco | vendere
+Fruttivendolo | mele | verdura | mercato | cassette | vendere
+Fioraio | bouquet | mazzo | rose | negozio | piante
+Guardia giurata | sorveglianza | vigilanza | banca | divisa | notte
+Buttafuori | discoteca | ingresso | grosso | sicurezza | lista
+Chef stellato | Michelin | cucina | ristorante | piatti | cuoco
+Sommelier | vino | assaggiare | degustazione | calice | annata
+Personal trainer | palestra | allenamento | esercizi | muscoli | fitness
+Psicologo | mente | lettino | parlare | terapia | problemi
+Nonno | anziano | nipoti | famiglia | pensione | papà
+Zio | parente | fratello | papà | mamma | nipote
+Cugino | parente | zio | figlio | famiglia | primo grado
+Suocera | marito | moglie | mamma | parente | critica
+Gemelli | uguali | nati | insieme | fratelli | identici
+Fidanzato | coppia | amore | ragazzo | sposarsi | anello
+Vicino di casa | accanto | condominio | pianerottolo | rumore | abitare
+Ospite | invitato | casa | cena | accogliere | visita
+Turista | viaggio | foto | visitare | mappa | straniero
+Pensionato | anziano | nipoti | lavoro | finito | cantieri
+Neonato | bebè | culla | pannolino | piangere | piccolo
+Adolescente | ragazzo | teenager | brufoli | scuola | ribelle
+Capo | ufficio | dirigente | comandare | lavoro | boss
+Collega | lavoro | ufficio | insieme | scrivania | compagno
+Testimone | matrimonio | processo | vedere | sposi | giurare
+Sposa | matrimonio | abito bianco | velo | marito | chiesa
+Eroe | coraggio | salvare | leggenda | protagonista | medaglia
+Gigante | enorme | alto | grande | fiaba | nano
+Nano | piccolo | Biancaneve | sette | basso | barba

@@ -1,0 +1,109 @@
+# Animali e natura
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Mucca | latte | muggire | fattoria | macchie | toro
+Maiale | rosa | fango | salame | grugnire | porcellino
+Pecora | lana | belare | gregge | pastore | agnello
+Capra | corna | formaggio | belare | montagna | Heidi
+Gallina | uova | pollaio | chioccia | coccodè | pulcino
+Gallo | chicchirichì | mattina | cresta | pollaio | sveglia
+Cavallo | galoppare | criniera | sella | nitrire | zoccoli
+Asino | raglio | testardo | somaro | orecchie | soma
+Coniglio | carote | orecchie | saltare | pasquale | tana
+Criceto | gabbia | ruota | roditore | piccolo | guance
+Pappagallo | parlare | piume | colorato | ripetere | becco
+Pesce rosso | acquario | boccia | arancione | memoria | nuotare
+Topo | formaggio | trappola | roditore | squittire | gatto
+Scoiattolo | noci | coda | albero | ghiande | roditore
+Riccio | spine | pungere | palla | animale | castagna
+Volpe | furba | coda | rossa | astuta | pollaio
+Lupo | ululare | branco | luna | Cappuccetto Rosso | cattivo
+Orso | grande | miele | letargo | bruno | polare
+Cervo | corna | bosco | Bambi | renna | palchi
+Cinghiale | bosco | zanne | maiale | caccia | Toscana
+Aquila | rapace | volare | becco | ali | artigli
+Gufo | notte | civetta | occhi | rapace | saggio
+Pipistrello | notte | volare | grotta | vampiro | Batman
+Piccione | piazza | grigio | città | tubare | viaggiatore
+Gabbiano | mare | spiaggia | Jonathan Livingston | volare | porto
+Pinguino | Polo Sud | ghiaccio | bianco e nero | uccello | camminare
+Struzzo | uccello | correre | testa | sabbia | grande
+Fenicottero | rosa | zampa | uccello | collo | lago
+Pavone | coda | piume | ruota | vanitoso | colori
+Cigno | lago | bianco | collo | brutto anatroccolo | elegante
+Anatra | qua qua | lago | becco | papera | nuotare
+Rana | saltare | stagno | verde | gracidare | principe
+Lumaca | lenta | guscio | bava | corna | insalata
+Formica | piccola | colonia | lavoratrice | cicala | zucchero
+Ragno | Spider-Man | otto zampe | tela | paura | insetto
+Mosca | ronzare | insetto | fastidiosa | zampe | schiacciare
+Coccinella | rossa | puntini | insetto | portafortuna | volare
+Scorpione | pungiglione | veleno | deserto | coda | segno zodiacale
+Serpente | strisciare | veleno | sibilare | vipera | squame
+Coccodrillo | denti | fiume | rettile | lacrime | alligatore
+Lucertola | coda | muro | sole | rettile | piccola
+Camaleonte | colore | cambiare | lingua | rettile | mimetizzarsi
+Delfino | mare | intelligente | salto | mammifero | Flipper
+Balena | grande | mare | mammifero | Moby Dick | sfiatatoio
+Polpo | tentacoli | otto | mare | inchiostro | ventose
+Medusa | pungere | trasparente | mare | tentacoli | urticante
+Granchio | chele | mare | camminare | lato | crostaceo
+Stella marina | mare | punte | cinque | fondale | Patrick
+Cavalluccio marino | mare | pesce | piccolo | coda | papà
+Foca | ghiaccio | baffi | mare | pinne | circo
+Orca | balena | assassina | bianco e nero | mare | Willy
+Scimmia | banana | albero | arrampicarsi | gorilla | primate
+Gorilla | scimmia | grande | King Kong | petto | primate
+Zebra | strisce | bianco e nero | Africa | cavallo | savana
+Ippopotamo | grande | fiume | Africa | bocca | pesante
+Rinoceronte | corno | Africa | grande | pelle | grigio
+Tigre | strisce | felino | arancione | India | Bengala
+Ghepardo | veloce | felino | macchie | Africa | correre
+Canguro | Australia | saltare | marsupio | cucciolo | boxe
+Koala | Australia | eucalipto | albero | orsetto | dormire
+Panda | Cina | bambù | bianco e nero | orso | WWF
+Cammello | gobbe | deserto | sete | dromedario | carovana
+Lama | sputare | Perù | lana | collo | animale
+Gatto nero | sfortuna | superstizione | felino | attraversare | strada
+Cucciolo | piccolo | cane | tenero | appena nato | giocare
+Dalmata | macchie | cane | Carica dei 101 | bianco | nero
+Barboncino | cane | riccio | piccolo | toelettatura | francese
+Pastore tedesco | cane | polizia | Rex | Germania | guardia
+Gatto persiano | pelo lungo | felino | razza | muso schiacciato | soffice
+Pulce | salto | prurito | cane | piccola | parassita
+Verme | terra | strisciare | lombrico | pesca | mela
+Bruco | farfalla | foglie | verde | strisciare | bozzolo
+Libellula | ali | stagno | insetto | volare | trasparenti
+Grillo | cri cri | Pinocchio | parlante | saltare | insetto
+Cicala | estate | canto | formica | albero | frinire
+Lucciola | luce | notte | insetto | estate | brillare
+Vespa | pungere | gialla | nera | insetto | Piaggio
+Quercia | albero | ghiande | legno | grande | forte
+Pino | albero | aghi | pigne | resina | Natale
+Palma | albero | tropicale | spiaggia | cocco | foglie
+Ulivo | olive | albero | olio | pace | ramoscello
+Cactus | spine | deserto | pianta | acqua | pungere
+Rosa | fiore | spine | rossa | profumo | San Valentino
+Girasole | giallo | campi | semi | fiore | Van Gogh
+Margherita | fiore | petali | m'ama | bianco | pizza
+Tulipano | fiore | Olanda | colorato | bulbo | primavera
+Erba | prato | verde | tagliare | giardino | falciare
+Foglia | albero | verde | autunno | cadere | ramo
+Seme | piantare | germogliare | pianta | terra | frutto
+Fango | terra | acqua | sporco | maiale | pioggia
+Sasso | pietra | lanciare | duro | roccia | ciottolo
+Sabbia | spiaggia | granelli | deserto | castello | clessidra
+Onda | mare | surf | spiaggia | schiuma | marea
+Marea | acqua alta | luna | alta | bassa | onde
+Nebbia | grigia | vedere | Pianura Padana | fitta | umidità
+Grandine | ghiaccio | chicchi | temporale | cadere | danni
+Fulmine | temporale | lampo | elettricità | tuono | cielo
+Vento | soffiare | aria | tempesta | bandiera | mulino
+Uragano | tempesta | vento | ciclone | America | distruzione
+Terremoto | scossa | crollo | tremare | Richter | sisma
+Tramonto | sole | sera | rosso | orizzonte | romantico
+Alba | sole | mattina | sorgere | presto | luce
+Stella cadente | San Lorenzo | desiderio | cielo | agosto | notte
+Eclissi | sole | luna | buio | coprire | astronomia
+Pianeta | sistema solare | Terra | Marte | orbita | sole
+Marte | pianeta | rosso | spazio | guerra | marziani

@@ -1,0 +1,101 @@
+# Fantasia, cinema, musica e arte
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Harry Potter | mago | Hogwarts | occhiali | cicatrice | bacchetta
+Il Signore degli Anelli | Mordor | hobbit | Frodo | Tolkien | Gandalf
+Star Wars | Guerre Stellari | Jedi | spada laser | Darth Vader | forza
+Titanic | nave | iceberg | DiCaprio | affondare | Rose
+Biancaneve | sette nani | mela | strega | specchio | principessa
+Cenerentola | scarpetta | mezzanotte | zucca | principe | matrigna
+Cappuccetto Rosso | lupo | nonna | bosco | cestino | cacciatore
+La Bella Addormentata | dormire | principessa | bacio | fuso | strega
+Peter Pan | volare | Isola che non c'è | Capitan Uncino | Trilli | crescere
+Alice nel Paese delle Meraviglie | coniglio | cappellaio | regina di cuori | tana | specchio
+Il Re Leone | Simba | Disney | Africa | Mufasa | Hakuna Matata
+La Sirenetta | Ariel | mare | coda | principe | Disney
+Frozen | Elsa | Anna | ghiaccio | Disney | Olaf
+Shrek | orco | verde | ciuchino | Fiona | palude
+Batman | pipistrello | Gotham | Joker | mantello | Robin
+Superman | volare | mantello | kryptonite | Clark Kent | eroe
+Spider-Man | ragno | ragnatela | Peter Parker | eroe | maschera
+Supereroe | poteri | mantello | salvare | Marvel | cattivo
+Zombie | morti viventi | cervello | camminare | horror | infezione
+Mummia | Egitto | bende | sarcofago | faraone | tomba
+Fata | ali | bacchetta | magia | buona | Trilli
+Unicorno | criniera | cavallo | magico | arcobaleno | bianco
+Sirena | coda | mare | pesce | canto | Ulisse
+Lupo mannaro | luna piena | trasformarsi | uomo | ululare | licantropo
+Folletto | piccolo | bosco | magia | orecchie | elfo
+Orco | gigante | cattivo | fiabe | mangiare | bambini
+Bacchetta magica | abracadabra | mago | incantesimo | fata | agitare
+Incantesimo | magia | strega | formula | mago | magico
+Lampada di Aladino | genio | desideri | strofinare | magia | tre
+Tappeto volante | Aladino | cielo | magia | Oriente | Jasmine
+Castello stregato | fantasmi | paura | notte | maledizione | torre
+Tesoro | forziere | pirati | oro | mappa | nascosto
+Mappa del tesoro | X | pirati | isola | cercare | scavare
+Alieno | extraterrestre | UFO | spazio | marziano | verde
+UFO | disco volante | alieni | cielo | avvistamento | extraterrestri
+Macchina del tempo | viaggio | passato | futuro | Ritorno al futuro | H.G. Wells
+Ritorno al futuro | DeLorean | Doc | Marty | macchina del tempo | film
+Jurassic Park | dinosauri | parco | film | Spielberg | isola
+E.T. | extraterrestre | telefono casa | Spielberg | bicicletta | dito
+Il Padrino | mafia | Corleone | film | offerta | Marlon Brando
+James Bond | 007 | spia | Martini | agente | servizio segreto
+Oscar | premio | cinema | statuetta | Hollywood | attore
+Festival di Venezia | cinema | Leone d'Oro | Lido | film | red carpet
+Red carpet | tappeto rosso | celebrità | sfilare | premiere | fotografi
+Sequel | seguito | film | secondo | continua | episodio
+Spoiler | finale | rivelare | rovinare | serie | trama
+Colonna sonora | musica | film | canzoni | compositore | Morricone
+Ennio Morricone | compositore | colonne sonore | western | Oscar | musica
+Western | cowboy | cavalli | pistole | Sergio Leone | saloon
+Cowboy | cavallo | cappello | far west | lazo | pistola
+Horror | paura | film | mostri | sangue | spavento
+Commedia | ridere | film | divertente | comico | battute
+Cinepanettone | Natale | film | De Sica | Boldi | vacanze
+Orchestra | musicisti | direttore | strumenti | concerto | sinfonica
+Direttore d'orchestra | bacchetta | dirigere | musicisti | concerto | gesti
+Pianoforte | tasti | bianchi e neri | suonare | coda | strumento
+Violino | archetto | corde | strumento | suonare | Paganini
+Batteria musicale | tamburi | piatti | bacchette | rock | ritmo
+Tromba | fiato | strumento | suonare | ottone | jazz
+Flauto | soffiare | strumento | buchi | dolce | traverso
+Fisarmonica | mantice | tasti | strumento | balera | aprire
+Concerto | musica | palco | cantante | pubblico | biglietto
+Rock | musica | chitarra elettrica | Elvis | band | Rolling Stones
+Rap | musica | rime | parlato | hip hop | strofe
+Jazz | musica | improvvisazione | sassofono | New Orleans | swing
+Musica classica | Mozart | Beethoven | orchestra | sinfonia | compositori
+Mozart | compositore | Austria | Amadeus | musica classica | genio
+Beethoven | compositore | sordo | sinfonia | musica classica | Germania
+Beatles | Liverpool | band | Lennon | McCartney | Yesterday
+Michael Jackson | Thriller | moonwalk | pop | re | ballare
+Elvis Presley | rock and roll | re | Memphis | ciuffo | anni cinquanta
+Madonna | cantante | pop | regina | Like a Virgin | Vergine
+Disco | vinile | musica | girare | puntina | 33 giri
+Eurovision | gara | canzoni | televoto | festival | Måneskin
+Måneskin | band | rock | Roma | Damiano | Eurovision
+Statua | scultura | marmo | monumento | piedistallo | scolpire
+Scultura | statua | marmo | scolpire | arte | scalpello
+Mosaico | tessere | piastrelle | arte | colori | Ravenna
+Graffiti | muro | bomboletta | spray | writer | murales
+Ritratto | quadro | pittura | viso | posare | foto
+Autoritratto | pittura | se stesso | Van Gogh | quadro | selfie
+Van Gogh | pittore | orecchio | girasoli | olandese | notte stellata
+Picasso | pittore | cubismo | Spagna | Guernica | quadri
+Tela | pittura | dipingere | quadro | cavalletto | ragno
+Cavalletto | pittore | tela | sostegno | gambe | dipingere
+Mostra | museo | opere | esposizione | arte | visitare
+Circo | tendone | clown | acrobati | leoni | giocoliere
+Giocoliere | palline | lanciare | circo | equilibrio | clown
+Equilibrista | filo | circo | cadere | camminare | in alto
+Marionette | fili | burattini | teatro | muovere | spettacolo
+Fiaba | c'era una volta | bambini | storia | lieto fine | principessa
+Leggenda | storia | antica | mito | raccontare | eroe
+Mitologia | dei | Zeus | greci | eroi | Olimpo
+Zeus | dio | fulmine | Olimpo | greco | Giove
+Ercole | forza | dodici fatiche | eroe | greco | muscoli
+Ulisse | Odissea | Itaca | viaggio | cavallo di Troia | Penelope
+Cavallo di Troia | legno | Greci | inganno | Ulisse | guerra
+Babbo Natale segreto | regalo | amici | sorteggio | anonimo | ufficio

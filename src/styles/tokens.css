@@ -1,0 +1,93 @@
+/*
+ * Identità visiva di Desco: token condivisi da tutta l'app e da tutti i giochi.
+ * Ogni gioco può sovrascrivere --accent (vedi accentStyle in src/shared/theme).
+ */
+
+:root {
+  /* Tipografia */
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
+  --font-body: 'Nunito Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.25rem;
+  --text-3xl: 3rem;
+
+  /* Spaziature e forme */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Area minima toccabile (mobile-first: mai sotto 44px) */
+  --tap-min: 48px;
+
+  --content-max: 34rem;
+
+  /* Palette del marchio (fissa) */
+  --brand-terracotta: #c9492e;
+  --brand-terracotta-light: #f07a5c;
+  --brand-zafferano: #f2b84b;
+  --brand-oliva: #6b7f3a;
+
+  /* Tema chiaro (predefinito) */
+  --bg: #fbf6ee;
+  --surface: #ffffff;
+  --surface-2: #f3ebdf;
+  --border: #e6dccd;
+  --text: #2a211b;
+  --text-muted: #6f6257;
+  --brand: var(--brand-terracotta);
+  --on-accent: #ffffff;
+  --success: #2f8a45;
+  --danger: #c8322b;
+  --shadow: 0 1px 2px rgb(42 33 27 / 0.06), 0 6px 20px rgb(42 33 27 / 0.08);
+  --focus-ring: 0 0 0 3px color-mix(in oklab, var(--accent) 45%, transparent);
+
+  /* Colore d'accento: quello del marchio, finché un gioco non lo sovrascrive */
+  --accent: var(--brand);
+
+  color-scheme: light;
+}
+
+/* Tema scuro: segue il sistema, a meno che l'utente non abbia scelto "chiaro" */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #1a1512;
+    --surface: #251e19;
+    --surface-2: #2f2620;
+    --border: #3d322a;
+    --text: #f5ede3;
+    --text-muted: #b5a698;
+    --brand: var(--brand-terracotta-light);
+    --success: #5cc070;
+    --danger: #ff6b5e;
+    --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  --bg: #1a1512;
+  --surface: #251e19;
+  --surface-2: #2f2620;
+  --border: #3d322a;
+  --text: #f5ede3;
+  --text-muted: #b5a698;
+  --brand: var(--brand-terracotta-light);
+  --success: #5cc070;
+  --danger: #ff6b5e;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.35);
+  color-scheme: dark;
+}

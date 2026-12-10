@@ -1,0 +1,19 @@
+.logo {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--brand);
+  line-height: 1;
+}
+
+.logo--sm {
+  font-size: var(--text-xl);
+}
+
+.logo--lg {
+  font-size: var(--text-3xl);
+}
+
+.logo__dot {
+  color: var(--brand-zafferano);
+}

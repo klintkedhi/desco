@@ -1,0 +1,4 @@
+.game-page__title {
+  font-size: var(--text-2xl);
+  color: var(--accent);
+}

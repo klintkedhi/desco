@@ -1,0 +1,25 @@
+---
+description: Contesto generale del progetto Desco (vale per tutti i prompt)
+globs:
+alwaysApply: true
+---
+
+# Desco — contesto del progetto
+
+Desco è una web app in italiano per giocare in compagnia con un solo telefono passato di mano in mano.
+Contiene più giochi: Taboo è il primo, altri verranno aggiunti in seguito.
+
+## Stack
+
+- Vite + React + TypeScript
+- React Router
+- Supabase
+- Deploy su Vercel
+
+## Principi
+
+- **Mobile-first**: pulsanti e aree toccabili di almeno 44px; supporto a tema chiaro e scuro.
+- **Giochi modulari**: ogni gioco è un modulo indipendente in `src/games/<id>/` e si registra nel registro dei giochi.
+- **Parti comuni condivise**: squadre, giocatori, timer, punteggi e suoni stanno in `src/shared/`; i giochi le riusano senza duplicarle.
+- **Logica separata dalla UI**: la logica di gioco sta in funzioni pure, testate con Vitest, separate dai componenti React.
+- **Lingua**: tutti i testi dell'interfaccia sono in italiano.

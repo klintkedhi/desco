@@ -1,0 +1,104 @@
+# Cultura italiana, feste e tradizioni
+# Formato: Parola | proibita | proibita | proibita | proibita | proibita
+
+Pasqua | uova | colomba | resurrezione | primavera | coniglio
+Pasquetta | lunedì | gita | picnic | fuori porta | grigliata
+Capodanno | 31 dicembre | mezzanotte | brindisi | fuochi | cotechino
+Halloween | zucca | dolcetto | scherzetto | streghe | ottobre
+San Valentino | innamorati | 14 febbraio | amore | cioccolatini | cuore
+Festa della mamma | maggio | lavoretto | regalo | fiori | domenica
+Festa del papà | 19 marzo | San Giuseppe | cravatta | zeppole | regalo
+Festa della donna | 8 marzo | mimosa | femminismo | auguri | fiore
+Mimosa | fiore | giallo | 8 marzo | donne | pianta
+Presepe | Natale | Gesù | statuine | capanna | Napoli
+Albero di Natale | addobbi | palline | luci | abete | regali
+Calza della Befana | carbone | dolci | gennaio | camino | Epifania
+Babbo Natale | regali | barba | slitta | renne | Polo Nord
+Renna | Babbo Natale | slitta | Rudolph | corna | Natale
+Cenone | Vigilia | Natale | mangiare | pesce | Capodanno
+Fuochi d'artificio | Capodanno | botti | cielo | colori | esplodere
+Tombolata | Natale | numeri | cartelle | famiglia | ambo
+Sagra | paese | festa | cibo | stand | tipico
+Palio di Siena | cavalli | contrade | piazza | fantino | corsa
+Festa patronale | santo | paese | processione | luminarie | banda
+Processione | santo | statua | chiesa | sfilare | candele
+Battesimo | neonato | acqua | chiesa | padrino | sacramento
+Comunione | ostia | chiesa | bambini | abito bianco | prima
+Cresima | sacramento | padrino | vescovo | ragazzi | chiesa
+Bomboniera | confetti | matrimonio | regalo | ricordo | invitati
+Confetti | matrimonio | bomboniera | mandorle | bianchi | Sulmona
+Lista nozze | regali | matrimonio | sposi | negozio | invitati
+Addio al celibato | sposo | amici | festa | matrimonio | ultima notte
+Luna di miele | sposi | viaggio | matrimonio | romantico | vacanza
+Laurea | università | corona d'alloro | dottore | tesi | festa
+Maturità | esame | scuola | quinta | notte prima | voto
+Notte prima degli esami | maturità | Venditti | ansia | studiare | canzone
+Gita scolastica | classe | pullman | professori | viaggio | scuola
+Settimana bianca | sci | neve | montagna | vacanza | inverno
+Pennichella | sonnellino | pomeriggio | riposo | pranzo | dormire
+Pranzo della domenica | famiglia | nonna | lasagne | tavola | parenti
+Scarpetta | sugo | pane | piatto | pulire | intingere
+Caffè sospeso | Napoli | pagare | sconosciuto | bar | gentilezza
+Mandolino | strumento | Napoli | corde | suonare | serenata
+Opera | lirica | teatro | cantanti | Verdi | Scala
+La Scala | teatro | Milano | opera | prima | lirica
+Divina Commedia | Dante | Inferno | Paradiso | Purgatorio | Beatrice
+Dante | Divina Commedia | poeta | Firenze | Inferno | Beatrice
+Leonardo da Vinci | Gioconda | genio | inventore | pittore | Rinascimento
+Gioconda | Monna Lisa | Leonardo | sorriso | Louvre | quadro
+Michelangelo | Cappella Sistina | David | scultore | pittore | Rinascimento
+David | statua | Michelangelo | Firenze | Golia | marmo
+Galileo | telescopio | eppur si muove | scienziato | Pisa | Terra
+Cristoforo Colombo | America | caravelle | scoprire | navigatore | 1492
+Garibaldi | Mille | camicie rosse | Unità d'Italia | eroe | Caprera
+Marco Polo | viaggio | Cina | Venezia | Milione | esploratore
+Pinocchio | burattino | naso | bugie | Geppetto | legno
+Geppetto | Pinocchio | falegname | papà | burattino | balena
+Fantozzi | Paolo Villaggio | ragioniere | sfortuna | nuvola | megadirettore
+Totò | attore | Napoli | comico | principe | film
+Sophia Loren | attrice | Napoli | Oscar | Ponti | bellissima
+Vasco Rossi | cantante | rock | Zocca | concerti | Albachiara
+Laura Pausini | cantante | Solarolo | Sanremo | Solitudine | voce
+Andrea Bocelli | tenore | cieco | cantante | lirica | Con te partirò
+Eros Ramazzotti | cantante | Roma | voce nasale | Più bella cosa | Michelle Hunziker
+Maradona | Napoli | calcio | argentino | mano de Dios | numero 10
+Valentino Rossi | moto | 46 | Tavullia | Dottore | MotoGP
+Ferrari | rossa | Maranello | cavallino | Formula Uno | macchina
+Piaggio | Vespa | scooter | Pontedera | moto | Ape
+Fiat 500 | macchina | piccola | Cinquecento | Torino | utilitaria
+Lambretta | scooter | moto | anni sessanta | Innocenti | vintage
+Made in Italy | prodotti | qualità | moda | esportazione | eccellenza
+Moda | vestiti | stilisti | sfilate | Milano | tendenza
+Armani | stilista | moda | Giorgio | Milano | eleganza
+Gucci | moda | lusso | Firenze | borse | marchio
+Sfilata | moda | passerella | modelle | stilista | vestiti
+Bel Paese | Italia | formaggio | Stoppani | penisola | bello
+Stivale | Italia | forma | scarpa | penisola | gamba
+Tricolore | bandiera | verde | bianco | rosso | Italia
+Inno di Mameli | Fratelli d'Italia | canzone | nazionale | cantare | stadio
+Repubblica | 2 giugno | Stato | presidente | monarchia | festa
+Mafia | criminalità | Sicilia | Cosa Nostra | boss | pizzo
+Burocrazia | uffici | moduli | timbri | code | carte
+Raccomandazione | conoscenze | lavoro | spinta | favore | posto
+Furbetto del cartellino | timbrare | ufficio | assenteismo | statale | badge
+Gesticolare | mani | parlare | agitare | italiano | muovere
+Mammone | bamboccione | casa | figlio | grande | coccolato
+Abbiocco | sonno | dopo pranzo | mangiato | stanchezza | pisolino
+Ciao | saluto | arrivederci | buongiorno | salve | hello
+Mamma mia | esclamazione | stupore | ABBA | italiano | caspita
+Dolce vita | Fellini | Roma | Mastroianni | lusso | film
+Cinecittà | Roma | studi | Fellini | film | set
+Commissario Montalbano | Camilleri | Sicilia | Vigata | Zingaretti | poliziotto
+Don Matteo | prete | Terence Hill | bicicletta | Gubbio | Spoleto
+Mike Bongiorno | allegria | quiz | conduttore | Rischiatutto | televisione
+Pippo Baudo | conduttore | Sanremo | televisione | presentatore | Sicilia
+Raffaella Carrà | cantante | caschetto | Tuca Tuca | ballare | televisione
+Domenico Modugno | Volare | cantante | blu dipinto di blu | Puglia | Sanremo
+Adriano Celentano | cantante | molleggiato | Azzurro | Milano | Claudia Mori
+Zecchino d'Oro | bambini | canzoni | Bologna | coro | Antoniano
+Commedia dell'arte | maschere | Arlecchino | Pulcinella | teatro | improvvisazione
+Arlecchino | maschera | Bergamo | rombi | colori | servo
+Pulcinella | maschera | Napoli | bianco | naso | segreto
+Tarantella | ballo | Sud | tamburello | danza | ragno
+Serenata | finestra | chitarra | cantare | amata | notte
+Gondoliere | Venezia | barcaiolo | remo | cappello | canale

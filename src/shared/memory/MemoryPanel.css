@@ -1,0 +1,35 @@
+.memory-panel__title {
+  font-size: var(--text-lg);
+}
+
+.memory-panel__count strong {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--accent);
+}
+
+.memory-panel__source {
+  font-size: var(--text-sm);
+}
+
+.memory-panel__error {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--danger);
+}
+
+.memory-panel__list summary {
+  min-height: var(--tap-min);
+  display: flex;
+  align-items: center;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.memory-panel__list p {
+  font-size: var(--text-sm);
+}
+
+.memory-panel > .btn {
+  align-self: flex-start;
+}
